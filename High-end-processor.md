@@ -1,8 +1,12 @@
 # 딥러닝 드론 제작을 위한 하이-엔드 프로세서 보드
 
 ## nVidia Jetson TX2
+   - 공식 사이트 : http://kr.nvidia.com/object/embedded-systems-dev-kits-modules-kr.html
+   - 개발자 사이트 : https://developer.nvidia.com/embedded/learn/tutorials
 
 ## Intel Edison
+   - 제품사양(한글) : https://ark.intel.com/ko/products/84574/Intel-Edison-Board-for-Arduino
+   - 개발자 사이트 : https://software.intel.com/en-us/iot/hardware/discontinued
 
 ## Qualcomm Snapdragon
    - 드론 동영상 : https://youtu.be/9WQ3LQfdYt8
