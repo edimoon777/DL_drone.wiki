@@ -10,14 +10,12 @@ _by Edimoon_
   * 장점
     - 저렴함 (중고는 10만원 내외로 구매 가능)
     - 영상인식, SLAM, 군집 비행 등 적용사례 가장 많음(논문 및 오픈소스도 많음).
-    - Matlab 라이브러리 및 예제도 많음.
-            
+    - Matlab 라이브러리 및 예제도 많음.            
   * 단점 
     - Inner loop 수정 불가
     - SDK가 옛날 버전이라 최신 리눅스 호환성 문제 확인 필요.
     - GPS 없음
-    - 페이로드 제약(추가 페이로드 거의 불가)
-   
+    - 페이로드 제약(추가 페이로드 거의 불가)   
   * 종합
     - 딥러닝 및 영상처리 알고리즘은 노트북에서 개발하고, Wi-fi로 자세 명령만 전송하도록 구축 가능.
     - 저렴하므로 초보자가 드론을 이용한 영상처리 알고리즘 개발에 적합함.
@@ -32,11 +30,14 @@ _by Edimoon_
   * 장점
     - AR.Drone 대비 최신 버전 지원(현재 SDK 3.0 지원 중)
     - GPS 내장. 
-
   * 단점 
     - Inner loop 수정 불가
     - 공식 SDK는 iOS, Android만 지원, **윈도우 불가**, Ubuntu 확인 필요.
     - 호버링 성능 낮은 편 (DJI대비)
+  * 종합
+    - AR.Drone 대비 성능은 좋으나 개발 관점에서 큰 이득이 없어 보임.
+    - 특히, SDK가 iOS와 Android만 지원하여 매우 제한적일 것 같음.
+      단, MAVLink를 지원하는 것 같으니 가능할 수도 있음.
 
 ![Bebop2](https://www.parrot.com/global/sites/default/files/styles/product_teaser_display/public/ps/3495-large-parrot-3495jpg.jpg?itok=TGE8SI4T)
 
@@ -50,18 +51,26 @@ _by Edimoon_
     - PX4 오픈소스 지원
   * 단점 
     - 영상 송/수신 별도 모듈 장착 필요(페이로드 제한)
+  * 종합
+    - 실내에서 재미삼아 코드 수정해서 제어기 테스트 용으로 좋음.
+    - 딥러닝을 위한 카메라 및 영상전송 기능을 구현하기엔 기체가 너무 작고 체공 시간이 매우 짧음(7분).
 
 ![Crazyflie 2.0](https://www.bitcraze.io/images/Crazyflie2.0/Crazyflie2.0-585px.JPG)
 
 ### 3DR Solo ($320) 
   * 공식 사이트 : https://3dr.com/solo-drone/
   * 제품 사양 : https://3dr.com/blog/solo-specs-just-the-facts-14480cb55722/
+  * 개발자 사이트 : https://dev.3dr.com/index.html
   * Ardupilot : http://ardupilot.org/dev/docs/solo.html
   * 장점
     - PX4 지원
     - 성능 대비 저렴 (단종 때문에 중고가 낮은 편)
   * 단점
     - 제품 출시 중단 (향후 지원 가능 여부 불확실)
+  * 종합
+    - Pixhawk 2를 내장하고 있어 가격 대비 상당히 좋은 플랫폼으로 판단됨.
+      단, 일반적인 Pixhawk2 코드를 바로 올릴 수 있는지 여부는 확인이 필요함.
+
 ![3DR Solo](https://3dr.com/wp-content/uploads/2017/03/Solo_r10c-1024x443.jpg)
 
 ### 3DR Iris+ ($650)
@@ -79,6 +88,7 @@ _by Edimoon_
   * 종합
     - 오픈소스 기반인 Pixhawk가 탑재되어 있어 곧바로 소스 수정하여 비행 가능.
     - nVidia보드와 연동한 딥러닝 기반의 TrailNet과 동일한 시스템 [nVidia Redtail Project](https://github.com/NVIDIA-Jetson/redtail/wiki)
+
 ![3DR Iris](https://cdn.shopify.com/s/files/1/0133/2492/products/Iris__White_600x600.jpg?v=1419543241)
 
 
@@ -91,6 +101,9 @@ _by Edimoon_
   * 단점
     - 고가임.
     - 해외 직구로만 구입 가능
+  * 종합
+    - Intel Edison을 중심으로 영상처리와 SLAM을 연구할 경우에 가장 빨리 비행 실험을 할 수 있는 방법임.
+ 
 
 ![Intel ARFD](https://docs.px4.io/assets/hardware/intel_aero/intel-aero-rtf.jpg)
 
@@ -101,6 +114,8 @@ _by Edimoon_
     - 페이로드 큰 편임.    
   * 단점
     - 매우 고가임.
+  * 종합
+    - DJI STK를 사용할 수 있고, 성능 좋은 플랫폼이지만 매우 고가이므로 검토 자체가 무의미함.
 
 ![Matrice 100](https://product1.djicdn.com/uploads/photos/3521/medium_p1.jpg)
 
