@@ -2,11 +2,34 @@
 _by Edimoon_
 * 드론용 비행제어 보드를 소개합니다.
 
-## Pixhawk
-  * PX4 지원 사이트 :  https://docs.px4.io/en/flight_controller/pixhawk_series.html
+## 오픈 하드웨어
+### Pixhawk
+   * 공식 사이트 : https://pixhawk.org/
+   * PX4 지원 사이트 :  https://docs.px4.io/en/flight_controller/pixhawk_series.html
 
-## DJI A3/N3
+### Beagle Bone Blue
+   * 공식 사이트 : https://beagleboard.org/blue
+   * Ardupilot 사이트 : http://ardupilot.org/copter/docs/common-beagle-bone-blue.html
+
+### Erle-Brain
+   * 공식 사이트 : https://erlerobotics.com/blog/
+   * Ardupilot 사이트 : http://ardupilot.org/copter/docs/common-erle-brain-linux-autopilot.html  
+
+##
+## 비공개 하드웨어   
+### DJI A3/N3
   * DJI SDK 지원 제품 : https://developer.dji.com/products/
-   
-## Navio2+Raspberry Pi 
-  * PX4 지원 사이트 : https://docs.px4.io/en/flight_controller/raspberry_pi_navio2.html
+
+### Navio2+Raspberry Pi 
+   * PX4 지원 사이트 : https://docs.px4.io/en/flight_controller/raspberry_pi_navio2.html
+   * Ardupilot 사이트 : http://ardupilot.org/copter/docs/common-navio2-overview.html
+
+### Parrot Bebop
+   * Ardupilot 사이트 : http://ardupilot.org/copter/docs/parrot-bebop-autopilot.html
+
+### Intel Aero RTF
+   * Ardupilot 사이트 : http://ardupilot.org/copter/docs/common-intel-aero-rtf.html
+
+
+### Qualcomm Snapdragon
+   * Ardupilot 사이트 : http://ardupilot.org/copter/docs/common-qualcomm-snapdragon-flight-kit.html
