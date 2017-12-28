@@ -1,4 +1,5 @@
 # 딥러닝 드론 제작을 위한 시뮬레이션 소프트웨어
+by Edimoon
 
 ## Airsim
    * 공식 사이트 : https://github.com/Microsoft/AirSim
