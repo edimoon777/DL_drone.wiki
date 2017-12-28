@@ -5,3 +5,5 @@
 
 ## Pixhawk
   *PX4 지원 사이트 :  https://docs.px4.io/en/flight_controller/pixhawk_series.html
+
+## intel Edison + PX4
