@@ -107,19 +107,19 @@ _by Edimoon_
 
 # 사양 비교
 
-|Spec.       |  AR.Drone  |   Bebop2   |Crazyflie 2.0|    Solo    |    Iris+   |    Intel   |
-|:----------:|:----------:|:----------:|:-----------:|:----------:|:----------:|:----------:|
-| Max Weight |   420g     |    500g    |      27g    |   1,800g   |   1,282g   |   1,900g   |
-| Endurance  |   12 min   |   25 min   |      7 min  |   25 min   |   20 min   |    20 min  |
-| FC         | Parrot     |    Parrot  |      PX4    |  Pixhawk2  |   Pixhawk  | PX4+Edison |
-| Processor  | ARM A8     | Dual core  |  Cortex-M4F | Cortex-M4F | Cortex-M4F | Cortex-M4F |
-| Camera     |   720p     |   1080p    |      X      |   Option   |   Option   |   Option   |
-| GPS        | X          |      O     |      X      |      O     |      O     |      O     |
-| Datalink   | Wi-Fi      |    Wi-Fi   |    Wi-Fi    |    Wi-Fi   |     UHF    |    Wi-Fi   |
-| Inner loop | Close      |  Close     |   Open      |    Open    |    Open    |   Open     | 
-| SDK Windows|    O       |    X       |     ?       |      O     |     O      |      O     |
-| SDK iOS    |    O       |    O       |     ?       |      O     |     O      |      O     |
-| SDK Linux  |    ?       |    ?       |     ?       |      ?     |     ?      |      ?     |
-| MAVLink    |    O       |    O       |     ?       |      ?     |     O      |      O     |
-| ROS Support|    ?       |    ?       |     ?       |      ?     |     O      |      ?     |
-| Price      | $170       |     $330   |     $180    |     $320   |     $650   |   $1,100   |
+|Spec.        |  AR.Drone  |   Bebop2   |Crazyflie 2.0|    Solo    |    Iris+   |    Intel   |
+|:-----------:|:----------:|:----------:|:-----------:|:----------:|:----------:|:----------:|
+| Max Weight  |   420g     |    500g    |      27g    |   1,800g   |   1,282g   |   1,900g   |
+| Endurance   |   12 min   |   25 min   |      7 min  |   25 min   |   20 min   |    20 min  |
+| FC          | Parrot     |    Parrot  |      PX4    |  Pixhawk2  |   Pixhawk  | PX4+Edison |
+| Processor   | ARM A8     | Dual core  |  Cortex-M4F | Cortex-M4F | Cortex-M4F | Cortex-M4F |
+| Camera      |   720p     |   1080p    |      X      |   Option   |   Option   |   Option   |
+| GPS         | X          |      O     |      X      |      O     |      O     |      O     |
+| Datalink    | Wi-Fi      |    Wi-Fi   |    Wi-Fi    |    Wi-Fi   |     UHF    |    Wi-Fi   |
+| Inner loop  | Close      |  Close     |   Open      |    Open    |    Open    |   Open     | 
+| SDK Windows |    O       |    X       |     ?       |      O     |     O      |      O     |
+| SDK iOS     |    O       |    O       |     ?       |      O     |     O      |      O     |
+| SDK Linux   |    ?       |    ?       |     ?       |      ?     |     ?      |      ?     |
+| MAVLink     |    O       |    O       |     ?       |      ?     |     O      |      O     |
+| ROS Support |    ?       |    ?       |     ?       |      ?     |     O      |      ?     |
+| Price       | $170       |     $330   |     $180    |     $320   |     $650   |   $1,100   |
