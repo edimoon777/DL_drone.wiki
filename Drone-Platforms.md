@@ -1,8 +1,8 @@
 # 딥러닝 드론 제작을 위한 플랫폼 비교
 _by Edimoon_
   
- 1. 완제기 기준으로만 비교하였으며, DIY로 제작하는 분은 FC보드 페이지를 참고하세요.
- 2. 가격은 Amazon의 단품 기준입니다.
+ 1. 완제품 기준으로만 비교하였으며, DIY로 제작하는 분은 FC보드 페이지를 참고하세요.
+ 2. 가격은 Amazon의 단품 기준입니다. (Intel 드론은 키트)
 
 ### Parrot AR Drone ($170)
   * Parrot 공식 사이트 : https://www.parrot.com/global/drones/parrot-ardrone-20-elite-edition
