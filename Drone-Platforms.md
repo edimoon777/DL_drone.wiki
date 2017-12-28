@@ -63,13 +63,13 @@ _by Edimoon_
   * 개발자 사이트 : https://dev.3dr.com/index.html
   * Ardupilot : http://ardupilot.org/dev/docs/solo.html
   * 장점
-    - PX4 지원
+    - Pixhawk 2 탑재 ([시스템 아키텍쳐](https://dev.3dr.com/concept-architecture.html))
     - 성능 대비 저렴 (단종 때문에 중고가 낮은 편)
   * 단점
     - 제품 출시 중단 (향후 지원 가능 여부 불확실)
   * 종합
     - Pixhawk 2를 내장하고 있어 가격 대비 상당히 좋은 플랫폼으로 판단됨.
-      단, 일반적인 Pixhawk2 코드를 바로 올릴 수 있는지 여부는 확인이 필요함.
+    - 일반적인 Pixhawk2와 동일하게 사용할 수 있는지 여부는 확인이 필요함.
 
 ![3DR Solo](https://3dr.com/wp-content/uploads/2017/03/Solo_r10c-1024x443.jpg)
 
