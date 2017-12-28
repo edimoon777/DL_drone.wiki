@@ -28,11 +28,11 @@ _by Edimoon_
   * Parrot 개발자 사이트 : http://developer.parrot.com/docs/bebop/
   * PX4 지원 사이트 : https://docs.px4.io/en/flight_controller/bebop.html
   * 장점
-    - AR.Drone 대비 최신 버전 지원(현재 SDK 3.0 지원 중)
+    - AR.Drone 대비 최신 버전 지원(현재 SDK 3 지원 중)
     - GPS 내장. 
   * 단점 
     - Inner loop 수정 불가
-    - 공식 SDK는 iOS, Android만 지원, **윈도우 불가**, Ubuntu 확인 필요.
+    - 공식 SDK는 iOS, Android, Unix만 지원, **윈도우 불가**, Ubuntu 확인 필요.
     - 호버링 성능 낮은 편 (DJI대비)
   * 종합
     - AR.Drone 대비 성능은 좋으나 개발 관점에서 큰 이득이 없어 보임.
