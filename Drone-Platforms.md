@@ -111,12 +111,13 @@ _by Edimoon_
 ### DJI Matrice series ($3,300~)
   * 공식 사이트 :https://www.dji.com/kr/matrice100
   * 장점
-    - SDK 지원(탑재 소프트웨어 수정 가능).
+    - Onboard SDK 지원(탑재 소프트웨어 수정 가능).
     - 페이로드 큰 편임.    
   * 단점
     - 매우 고가임.
   * 종합
     - DJI STK를 사용할 수 있고, 성능 좋은 플랫폼이지만 매우 고가이므로 검토 자체가 무의미함.
+    - Mobile SDK는 DJI 드론 전 제품에 적용 가능하나 iOS9+ 과 Android만 지원함.
 
 ![Matrice 100](https://product1.djicdn.com/uploads/photos/3521/medium_p1.jpg)
 
