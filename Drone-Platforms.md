@@ -64,19 +64,20 @@ _by Edimoon_
 
 ### 3DR Iris+ ($650)
   * 공식 사이트 : 없음.
-  * 리뷰 사이트 : https://www.rcgroups.com/forums/showthread.php?2046042-3DR-IRIS-PIXHAWK-Review-Waypoint-capable-RTF-Quad-Dev-Edition
-  * 3DR  
+  * 리뷰 사이트 : http://mydronelab.com/reviews/3dr-iris-plus.html
   * 장점
     - Pixhawk이 탑재되므로 pixhawk 호환 모듈 모두 사용 가능.
     - 페이로드 적절함
-
+   
   * 단점
     - 비용 부담.
     - 단종되어 부품 미리 수급해야 함.
+    - DJI 부품과 Pixhawk을 이용한 유사 제품 많음.
+
   * 종합
     - 오픈소스 기반인 Pixhawk가 탑재되어 있어 곧바로 소스 수정하여 비행 가능.
-    - nVidia보드와 연동한 딥러닝 기반의 TrailNet과 동일한 시스템
-![3DR Iris](https://images-na.ssl-images-amazon.com/images/I/41xY3fVTaZL.jpg)
+    - nVidia보드와 연동한 딥러닝 기반의 TrailNet과 동일한 시스템 [nVidia Redtail Project](https://github.com/NVIDIA-Jetson/redtail/wiki)
+![3DR Iris](http://mydronelab.com/wp-content/uploads/2016/05/3DR-design.jpg)
 
 
 ### Intel Aero Ready to Fly Drone ($1,100)
