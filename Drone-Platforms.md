@@ -1,7 +1,7 @@
 # 딥러닝 드론 제작을 위한 플랫폼 비교
 _by Edimoon_
   
- 1. 완제기 기준으로만 비교하였으며, FC보드를 이용해 DIY로 제작하는 분은 FC보드 비교 페이지를 참고하세요.
+ 1. 완제기 기준으로만 비교하였으며, DIY로 제작하는 분은 FC보드 페이지를 참고하세요.
  2. 가격은 Amazon의 단품 기준입니다.
 
 ### Parrot AR Drone ($170)
@@ -77,7 +77,7 @@ _by Edimoon_
   * 종합
     - 오픈소스 기반인 Pixhawk가 탑재되어 있어 곧바로 소스 수정하여 비행 가능.
     - nVidia보드와 연동한 딥러닝 기반의 TrailNet과 동일한 시스템 [nVidia Redtail Project](https://github.com/NVIDIA-Jetson/redtail/wiki)
-![3DR Iris](http://mydronelab.com/wp-content/uploads/2016/05/3DR-design.jpg)
+![3DR Iris](https://cdn.shopify.com/s/files/1/0133/2492/products/Iris__White_600x600.jpg?v=1419543241)
 
 
 ### Intel Aero Ready to Fly Drone ($1,100)
