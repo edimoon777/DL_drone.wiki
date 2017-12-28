@@ -1,4 +1,6 @@
 # 딥러닝 드론 제작을 위한 고성능 프로세서
+_by Edimoon_
+* 딥러닝, 영상처리, SLAM 등을 탑재할 보드들을 소개합니다.
 
 ## nVidia Jetson TX2
    - 공식 사이트 : http://kr.nvidia.com/object/embedded-systems-dev-kits-modules-kr.html
