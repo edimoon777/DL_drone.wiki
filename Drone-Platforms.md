@@ -4,7 +4,7 @@ _by Edimoon_
  1. 완제품 기준으로만 비교하였으며, DIY로 제작하는 분은 FC보드 페이지를 참고하세요.
  2. 가격은 Amazon의 단품 기준입니다. (Intel 드론은 키트)
 
-### Parrot AR Drone ($170)
+## Parrot AR Drone ($170)
   * Parrot 공식 사이트 : https://www.parrot.com/global/drones/parrot-ardrone-20-elite-edition
   * Parrot 개발자 사이트 : http://developer.parrot.com/products.html
   * 장점
@@ -23,7 +23,7 @@ _by Edimoon_
 ![AR.Drone](https://www.parrot.com/global/sites/default/files/styles/product_teaser_display/public/ps/3029-large-parrot-3029jpg.jpg?itok=MpXbCuWU) 
 
 
-### Parrot Bebop 2 ($330)
+## Parrot Bebop 2 ($330)
   * 공식 사이트 : https://www.parrot.com/global/drones/parrot-bebop-2
   * Parrot 개발자 사이트 : http://developer.parrot.com/docs/bebop/
   * PX4 지원 사이트 : https://docs.px4.io/en/flight_controller/bebop.html
@@ -42,7 +42,7 @@ _by Edimoon_
 ![Bebop2](https://www.parrot.com/global/sites/default/files/styles/product_teaser_display/public/ps/3495-large-parrot-3495jpg.jpg?itok=TGE8SI4T)
 
 
-### Bitcraze Crazyflie 2.0 ($180)
+## Bitcraze Crazyflie 2.0 ($180)
   * 공식 사이트 : https://www.bitcraze.io/crazyflie-2/
   * PX4 지원 사이트 : https://docs.px4.io/en/flight_controller/crazyflie2.html
   * ! UPENN GRASP Lab 쿠마 교수님의 실내 군집 비행에 사용된 드론 ([동영상](https://www.youtube.com/watch?v=YQIMGV5vtd4))
@@ -58,7 +58,7 @@ _by Edimoon_
 
 ![Crazyflie 2.0](https://www.bitcraze.io/images/Crazyflie2.0/Crazyflie2.0-585px.JPG)
 
-### 3DR Solo ($320) 
+## 3DR Solo ($320) 
   * 공식 사이트 : https://3dr.com/solo-drone/
   * 제품 사양 : https://3dr.com/blog/solo-specs-just-the-facts-14480cb55722/
   * 개발자 사이트 : https://dev.3dr.com/index.html
@@ -75,7 +75,7 @@ _by Edimoon_
 
 ![3DR Solo](https://3dr.com/wp-content/uploads/2017/03/Solo_r10c-1024x443.jpg)
 
-### 3DR Iris+ ($650)
+## 3DR Iris+ ($650)
   * 공식 사이트 : 없음.
   * 리뷰 사이트 : http://mydronelab.com/reviews/3dr-iris-plus.html
   * 장점
@@ -94,7 +94,7 @@ _by Edimoon_
 ![3DR Iris](https://cdn.shopify.com/s/files/1/0133/2492/products/Iris__White_600x600.jpg?v=1419543241)
 
 
-### Intel Aero Ready to Fly Drone ($1,100)
+## Intel Aero Ready to Fly Drone ($1,100)
   * 공식 사이트 : https://software.intel.com/en-us/aero/drone-kit
   * PX4 개발자 사이트 : https://docs.px4.io/en/flight_controller/intel_aero.html
   * 장점
@@ -109,7 +109,7 @@ _by Edimoon_
 
 ![Intel ARFD](https://docs.px4.io/assets/hardware/intel_aero/intel-aero-rtf.jpg)
 
-### DJI Matrice series ($3,300~)
+## DJI Matrice series ($3,300~)
   * 공식 사이트 :https://www.dji.com/kr/matrice100
   * 장점
     - Onboard SDK 지원(탑재 소프트웨어 수정 가능).
