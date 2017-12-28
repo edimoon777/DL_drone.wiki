@@ -94,7 +94,7 @@ _by Edimoon_
 ![3DR Iris](https://cdn.shopify.com/s/files/1/0133/2492/products/Iris__White_600x600.jpg?v=1419543241)
 
 
-## Intel Aero Ready to Fly Drone ($1,100)
+## Intel Aero Ready To Fly(RTF) Drone ($1,100)
   * 공식 사이트 : https://software.intel.com/en-us/aero/drone-kit
   * PX4 개발자 사이트 : https://docs.px4.io/en/flight_controller/intel_aero.html
   * 장점
