@@ -1,4 +1,4 @@
-# 딥러닝 드론 제작을 위한 하이-엔드 프로세서 보드
+# 딥러닝 드론 제작을 위한 고성능 프로세서
 
 ## nVidia Jetson TX2
    - 공식 사이트 : http://kr.nvidia.com/object/embedded-systems-dev-kits-modules-kr.html
