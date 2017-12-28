@@ -45,6 +45,7 @@ _by Edimoon_
 ### Bitcraze Crazyflie 2.0 ($180)
   * 공식 사이트 : https://www.bitcraze.io/crazyflie-2/
   * PX4 지원 사이트 : https://docs.px4.io/en/flight_controller/crazyflie2.html
+  * ! UPENN GRASP Lab 쿠마 교수님의 실내 군집 비행에 사용된 드론 ([동영상](https://www.youtube.com/watch?v=YQIMGV5vtd4))
   * 장점
     - 초소형으로 실내 비행 유리
     - 저렴
