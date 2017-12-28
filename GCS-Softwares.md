@@ -1,7 +1,7 @@
 # 딥러닝 드론 제작을 위한 GCS 소프트웨어
-
-## 참고자료
-   GCS SW 비교 사이트 : http://ardupilot.org/copter/docs/common-choosing-a-ground-station.html
+_by Edimoon_
+* 드론용 GCS소프트웨어를 소개합니다.
+* GCS SW 비교 참고 사이트 : http://ardupilot.org/copter/docs/common-choosing-a-ground-station.html
 
 ## Desktop
 ### QGroundControl
