@@ -26,6 +26,7 @@ _by Edimoon_
 
 
 ### Parrot Bebop 2 ($330)
+  * 공식 사이트 : https://www.parrot.com/global/drones/parrot-bebop-2
   * Parrot 개발자 사이트 : http://developer.parrot.com/docs/bebop/
   * PX4 지원 사이트 : https://docs.px4.io/en/flight_controller/bebop.html
   * 장점
@@ -54,6 +55,7 @@ _by Edimoon_
 
 ### 3DR Solo ($320) 
   * 공식 사이트 : https://3dr.com/solo-drone/
+  * 제품 사양 : https://3dr.com/blog/solo-specs-just-the-facts-14480cb55722/
   * Ardupilot : http://ardupilot.org/dev/docs/solo.html
   * 장점
     - PX4 지원
@@ -103,13 +105,21 @@ _by Edimoon_
 ![Matrice 100](https://product1.djicdn.com/uploads/photos/3521/medium_p1.jpg)
 
 
-# 비교표
+# 사양 비교
 
-| Drone      |  AR.Drone  |   Bebop2   | Crazyflie 2.0 |    Solo    |    Iris+   |    Intel   |DJI matrice |
-|:----------:|:----------:|:----------:|:-------------:|:----------:|:----------:|:----------:|:----------:|
-| Weight     |            |            |      27g      |            |            |            |            |
-| Endurance  |            |            |      7 min    |            |            |            |            |
-| FC         | Parrot     |    Parrot  |      PX4      |     PX4    |   Pixhawk  | PX4+Edison |    DJI     |
-| GPS        | X          |      O     |      X        |      O     |      O     |      O     |     O      |
-| Datalink   | Wi-Fi      |    Wi-Fi   |    Wi-Fi      |    UHF     |     UHF    |    Wi-Fi   |    Wi-Fi   |      
-| Price      | $170       |     $330   |     $180      |     $320   |     $650   |   $1,100   |   $3,300~  |
+|Spec.       |  AR.Drone  |   Bebop2   |Crazyflie 2.0|    Solo    |    Iris+   |    Intel   |
+|:----------:|:----------:|:----------:|:-----------:|:----------:|:----------:|:----------:|
+| Max Weight |   420g     |    500g    |      27g    |   1,800g   |   1,282g   |   1,900g   |
+| Endurance  |   12 min   |   25 min   |      7 min  |   25 min   |   20 min   |    20 min  |
+| FC         | Parrot     |    Parrot  |      PX4    |  Pixhawk2  |   Pixhawk  | PX4+Edison |
+| Processor  | ARM A8     | Dual core  |  Cortex-M4F | Cortex-M4F | Cortex-M4F | Cortex-M4F |
+| Camera     |   720p     |   1080p    |      X      |   Option   |   Option   |   Option   |
+| GPS        | X          |      O     |      X      |      O     |      O     |      O     |
+| Datalink   | Wi-Fi      |    Wi-Fi   |    Wi-Fi    |    Wi-Fi   |     UHF    |    Wi-Fi   |
+| Inner loop | Close      |  Close     |   Open      |    Open    |    Open    |   Open     | 
+| SDK Windows|    O       |    X       |     ?       |      O     |     O      |      O     |
+| SDK iOS    |    O       |    O       |     ?       |      O     |     O      |      O     |
+| SDK Linux  |    ?       |    ?       |     ?       |      ?     |     ?      |      ?     |
+| MAVLink    |    O       |    O       |     ?       |      ?     |     O      |      O     |
+| ROS Support|    ?       |    ?       |     ?       |      ?     |     O      |      ?     |
+| Price      | $170       |     $330   |     $180    |     $320   |     $650   |   $1,100   |
