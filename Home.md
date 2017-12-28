@@ -1,3 +1,13 @@
 Welcome to the DL_drone_community wiki!
 
 딥러닝 드론 제작을 위한 정보를 정리하는 곳입니다.
+
+[1. 드론 플랫폼 비교](https://github.com/edimoon777/DL_drone/wiki/Drone-Platforms)
+
+[2. 드론 비행제어 보드 비교](https://github.com/edimoon777/DL_drone/wiki/FC-boards)
+
+[3. 고성능 탑재 보드 비교](https://github.com/edimoon777/DL_drone/wiki/High-end-processor)
+
+[4. 드론 시뮬레이션 환경 비교](https://github.com/edimoon777/DL_drone/wiki/Drone-Simulation-Tools)
+
+[5. GCS 소프트웨어](https://github.com/edimoon777/DL_drone/wiki/GCS-Softwares)
