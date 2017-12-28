@@ -126,7 +126,7 @@ _by Edimoon_
 
 # 사양 비교
 
-|Spec.        |  AR.Drone  |   Bebop2   |Crazyflie 2.0|    Solo    |    Iris+   |    Intel   |
+|Spec.        |  AR.Drone  |   Bebop2   |Crazyflie 2.0|    Solo    |    Iris+   | Intel Aero |
 |:-----------:|:----------:|:----------:|:-----------:|:----------:|:----------:|:----------:|
 | Max Weight  |   420g     |    500g    |      27g    |   1,800g   |   1,282g   |   1,900g   |
 | Endurance   |   12 min   |   25 min   |      7 min  |   25 min   |   20 min   |    20 min  |
