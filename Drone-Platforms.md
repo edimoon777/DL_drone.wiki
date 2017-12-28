@@ -101,3 +101,15 @@ _by Edimoon_
     - 매우 고가임.
 
 ![Matrice 100](https://product1.djicdn.com/uploads/photos/3521/medium_p1.jpg)
+
+
+# 비교표
+
+| Drone      |  AR.Drone  |   Bebop2   | Crazyflie 2.0 |    Solo    |    Iris+   |    Intel   |DJI matrice |
+|:----------:|:----------:|:----------:|:-------------:|:----------:|:----------:|:----------:|:----------:|
+| Weight     |            |            |      27g      |            |            |            |            |
+| Endurance  |            |            |      7 min    |            |            |            |            |
+| FC         | Parrot     |    Parrot  |      PX4      |     PX4    |   Pixhawk  | PX4+Edison |    DJI     |
+| GPS        | X          |      O     |      X        |      O     |      O     |      O     |     O      |
+| Datalink   | Wi-Fi      |    Wi-Fi   |    Wi-Fi      |    UHF     |     UHF    |    Wi-Fi   |    Wi-Fi   |      
+| Price      | $170       |     $330   |     $180      |     $320   |     $650   |   $1,100   |   $3,300~  |
