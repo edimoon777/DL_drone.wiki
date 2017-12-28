@@ -3,6 +3,7 @@
 ## nVidia Jetson TX2
    - 공식 사이트 : http://kr.nvidia.com/object/embedded-systems-dev-kits-modules-kr.html
    - 개발자 사이트 : https://developer.nvidia.com/embedded/learn/tutorials
+   - Pixhawk 연동 내용 : https://github.com/NVIDIA-Jetson/redtail/wiki/3DR-Iris-Setup#jetson-board
 
 ## Intel Edison
    - 제품사양(한글) : https://ark.intel.com/ko/products/84574/Intel-Edison-Board-for-Arduino
