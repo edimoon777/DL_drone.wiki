@@ -2,6 +2,11 @@
 
 ## nVidia Jetson TX2
 
-## intel Edison
+## Intel Edison
 
 ## Qualcomm Snapdragon
+   - 드론 동영상 : https://youtu.be/9WQ3LQfdYt8
+   - 퀄컴 개발자 사이트 : https://developer.qualcomm.com/hardware/snapdragon-flight
+
+## DJI Manifold
+   - DJI SDK 지원 제품 : https://developer.dji.com/products/
