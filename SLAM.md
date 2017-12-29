@@ -2,5 +2,5 @@
 _by Edimoon_
 
 
-## Open SLAM
+## OpenSLAM
   - https://openslam.org/
