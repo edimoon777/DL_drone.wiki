@@ -1,4 +1,4 @@
-# PX4 명령어 정리
+# 개발환경 명령어 정리
 ## jMAVSim 실행하기
 링크 : https://dev.px4.io/kr/setup/building_px4.html
 1. 소스 폴더 만들기
