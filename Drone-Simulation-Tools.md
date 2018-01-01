@@ -11,6 +11,23 @@ _by Edimoon_
 ## jMAVSim
    * 공식 사이트 : https://pixhawk.org/dev/hil/jmavsim
    * PX4 연동 : https://dev.px4.io/en/simulation/jmavsim.html
+### jMAVSim 실행하기
+링크 : https://dev.px4.io/kr/setup/building_px4.html
+1. 소스 폴더 만들기
+<code> mkdir -p ~/src </code>
+
+2. git파일 동기화
+<code> cd ~/src
+git clone https://github.com/PX4/Firmware.git
+</code>
+
+3. 실행하기 *설치되어 있으면 여기서 실행하면 됨.
+<code>cd Firmware
+make posix jmavsim
+</code>
+
+4. 이륙하기
+pxh> <code> commander takeoff </code>
 
 ## Rviz
    * 공식 사이트 : http://wiki.ros.org/rviz
