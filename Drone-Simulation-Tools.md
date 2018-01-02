@@ -6,8 +6,23 @@ _by Edimoon_
    * 공식 사이트 : https://github.com/Microsoft/AirSim
 
 1. [Unreal 설치방법](https://docs.unrealengine.com/latest/INT/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow/index.html)  
+<pre><code>     # go to folder where you clone GitHub projects
+     git clone -b 4.17 https://github.com/EpicGames/UnrealEngine.git
+     cd UnrealEngine
+     # few times Epic folks broke the build so we will get commit that works
+     git checkout af96417313a908b20621a443175ba91683c238c8
+     ./Setup.sh
+     ./GenerateProjectFiles.sh
+     make
+</code></pre>
 
 2. [Airsim 설치방법](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)  
+<pre><code>     # go to folder where you clone GitHub projects
+     git clone https://github.com/Microsoft/AirSim.git
+     cd AirSim
+     ./setup.sh
+     ./build.sh
+</code></pre>
 
 3. [Unreal 실행방법](https://docs.unrealengine.com/latest/INT/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow/4/index.html)  
 `~/UnrealEngine/Engine/Binaries/Linux/$ ./UE4Editor`
