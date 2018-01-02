@@ -7,7 +7,7 @@ _by Edimoon_
 
 1. [Unreal 설치방법](https://docs.unrealengine.com/latest/INT/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow/index.html)  
 
-2. [Airsim 설치방법]()  
+2. [Airsim 설치방법](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)  
 
 3. [Unreal 실행방법](https://docs.unrealengine.com/latest/INT/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow/4/index.html)  
 `~/UnrealEngine/Engine/Binaries/Linux/$ ./UE4Editor`
