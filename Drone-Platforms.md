@@ -18,7 +18,7 @@ _by Edimoon_
     - 페이로드 제약(추가 페이로드 거의 불가)   
   * 종합
     - 딥러닝 및 영상처리 알고리즘은 노트북에서 개발하고, Wi-fi로 자세 명령만 전송하도록 구축 가능.
-    - 저렴하므로 초보자가 드론을 이용한 영상처리 알고리즘 개발에 적합함.
+    - 저렴하므로 초보자가 드론을 이용한 영상처리, SLAM 알고리즘 개발에 적합함.
 
 ![AR.Drone](https://www.parrot.com/global/sites/default/files/styles/product_teaser_display/public/ps/3029-large-parrot-3029jpg.jpg?itok=MpXbCuWU) 
 
