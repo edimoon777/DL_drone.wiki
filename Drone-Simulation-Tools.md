@@ -50,7 +50,7 @@ git clone https://github.com/PX4/Firmware.git
 </code>
 
 3. 실행하기 *설치되어 있으면 여기서 실행하면 됨.
-<code>cd Firmware
+<code>cd ~/src/Firmware
 make posix jmavsim
 </code>
 
