@@ -24,6 +24,19 @@ pycharm-community
 # Anaconda 설치
 ### Anaconda 리눅스 설치 방법
 http://antilibrary.org/727
+1. 설치파일 다운로드 : https://www.anaconda.com/download/#linux
+2. 설치파일 실행  
+<pre> bash ~/path/Anaconda3-5.0.1-Linux-x86_64.sh </pre>
+
+3. 설치상태 확인 (터미널 종료 후 재실행)
+<pre>
+conda list         #리스트 확인
+conda info --envs  #환경변수 확인
+conda update conda #업데이트 확인
+</pre>
+
+4. Jupyter notebook 실행
+<pre> jupyter notebook </pre>
 
 ### Anaconda/Jupyter를 이용한 python 사용법
 http://temp123.tistory.com/category/ComputerScience/Python
