@@ -28,6 +28,9 @@ _by Edimoon_
 3. Unreal 실행방법 [(링크)](https://docs.unrealengine.com/latest/INT/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow/4/index.html)  
 `~/UnrealEngine/Engine/Binaries/Linux/$ ./UE4Editor`
 
+4. Airsim 실행방법 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_blocks.md)
+* 빌드하기
+
 4. Tutorial
 * RL with Airsim : https://github.com/Microsoft/AirSim/blob/master/docs/reinforcement_learning.md
 
