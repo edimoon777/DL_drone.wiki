@@ -2,10 +2,10 @@
 http://temp123.tistory.com/category/ComputerScience/Python
 
 ### Pycharm 리눅스 설치 방법
-1. 압축파일을 이용한 설치 
-http://hunit.tistory.com/268
+1. 압축파일을 이용한 설치
+: http://hunit.tistory.com/268
 
-2. Terminal을 이용한 설치
+2. Terminal을 이용한 설치 : 
 http://goodtogreate.tistory.com/entry/PyCharm%EC%9D%84-%EC%9A%B0%EB%B6%84%ED%88%AC-1404%EC%84%A4%EC%B9%98-%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95
 
 
