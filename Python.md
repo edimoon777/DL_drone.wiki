@@ -11,5 +11,5 @@ http://goodtogreate.tistory.com/entry/PyCharm%EC%9D%84-%EC%9A%B0%EB%B6%84%ED%88%
 ### Anaconda 리눅스 설치 방법
 http://antilibrary.org/727
 
-### Anaconda를 이용한 python 사용법
+### Anaconda/Jupyter를 이용한 python 사용법
 http://temp123.tistory.com/category/ComputerScience/Python
