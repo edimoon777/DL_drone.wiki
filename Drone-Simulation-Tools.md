@@ -14,7 +14,7 @@ _by Edimoon_
      git checkout af96417313a908b20621a443175ba91683c238c8
      ./Setup.sh
      ./GenerateProjectFiles.sh
-     make
+     make    ## 1시간 이상 소요됨.
 </code></pre>
 
 2. Airsim 설치방법 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)  
