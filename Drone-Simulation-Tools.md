@@ -29,13 +29,13 @@ _by Edimoon_
 `~/UnrealEngine/Engine/Binaries/Linux/$ ./UE4Editor`
 
 4. Airsim 실행방법 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_blocks.md)  
-* Unreal에서 Blocks 프로젝트를 선택  
-`AirSim/Unreal/Environments/Blocks/Blocks.uproject`
-* '플레이' 선택
+    - Unreal에서 Blocks 프로젝트를 선택  
+      `AirSim/Unreal/Environments/Blocks/Blocks.uproject`
+    - '플레이' 선택
 
-5. Tutorial
-* Airsim 강화학습 : https://github.com/Microsoft/AirSim/blob/master/docs/reinforcement_learning.md
-* TensorFlow를 이용한 충돌회피 : https://github.com/simondlevy/AirSimTensorFlow
+5. Tutorial 따라하기따라하기
+    - Airsim 강화학습 : https://github.com/Microsoft/AirSim/blob/master/docs/reinforcement_learning.md
+    - TensorFlow를 이용한 충돌회피 : https://github.com/simondlevy/AirSimTensorFlow
 
 ***
 
