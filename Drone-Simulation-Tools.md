@@ -33,7 +33,7 @@ _by Edimoon_
       `AirSim/Unreal/Environments/Blocks/Blocks.uproject`
     - '플레이' 선택
 
-5. Tutorial 따라하기따라하기
+5. Tutorial 따라하기
     - Airsim 강화학습 : https://github.com/Microsoft/AirSim/blob/master/docs/reinforcement_learning.md
     - TensorFlow를 이용한 충돌회피 : https://github.com/simondlevy/AirSimTensorFlow
 
