@@ -7,6 +7,9 @@ _by Edimoon_
 ### Pixhawk
    * 공식 사이트 : https://pixhawk.org/
    * PX4 지원 사이트 :  https://docs.px4.io/en/flight_controller/pixhawk_series.html  
+   * 특징
+     - 개발자 수 가장 많음.
+     - CPU : 
 
 |  Pixhawk | Pixhawk 2.1|
 |:--------:|:----------:|
