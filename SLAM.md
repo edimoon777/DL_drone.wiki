@@ -6,10 +6,14 @@ _by Edimoon_
   - https://openslam.org/
 
 ## Depth Camera
-# intel RealSense
+### Intel RealSense
+* 공식 사이트 : https://software.intel.com/sites/products/realsense/slam/developer_guide.html
 
-# Parrot S.L.A.M.dunk
+### Parrot S.L.A.M.dunk
+* 공식 사이트 : https://www.parrot.com/be/business-solutions/parrot-slamdunk#parrot-slamdunk-details
 
-# Microsoft 
+### Microsoft kinect 2
+* 공식 사이트 : https://www.xbox.com/ko-KR/kinect/
 
-# DJI 
+### DJI Guidance
+* 공식 사이트 : https://www.dji.com/guidance
