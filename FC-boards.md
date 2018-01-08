@@ -6,7 +6,18 @@ _by Edimoon_
 ## 오픈 하드웨어
 ### Pixhawk
    * 공식 사이트 : https://pixhawk.org/
-   * PX4 지원 사이트 :  https://docs.px4.io/en/flight_controller/pixhawk_series.html
+   * PX4 지원 사이트 :  https://docs.px4.io/en/flight_controller/pixhawk_series.html  
+
+|Pixhawk | Pixhawk 2|
+|--------|----------|
+|img     |    img   |
+|--------|----------|
+Pixhawk  
+![Pixhawk](https://images-na.ssl-images-amazon.com/images/I/412SSHeT5gL._SY300_.jpg)     
+Pixhawk 2  
+![Pixhawk2](http://store.jdrones.com/v/vspfiles/photos/pixhawkv2-2.jpg)  
+Pixhawk과 Pixhawk2 비교
+![Pixhawk vs Pixhawk 2](http://cfile25.uf.tistory.com/image/251B323658201A5129B4E1)
 
 ### Beagle Bone Blue
    * 공식 사이트 : https://beagleboard.org/blue
