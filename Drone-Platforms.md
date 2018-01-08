@@ -74,7 +74,7 @@ _by Edimoon_
     - 일반적인 Pixhawk2와 동일하게 사용할 수 있는지 여부는 확인이 필요함.
     - 오픈소스라 초기에 국내 드론 업체들이 많이 연구했다고 함(탑재코드 수정 가능?)
 
-![3DR Solo](https://3dr.com/wp-content/uploads/2017/03/Solo_r10c-1024x443.jpg)
+![3DR Solo](https://s-media-cache-ak0.pinimg.com/originals/e9/5a/b5/e95ab5b7156014de43a2d3162fd42132.jpg)
 
 ## 3DR Iris+ ($650)
   * 공식 사이트 : 없음.
