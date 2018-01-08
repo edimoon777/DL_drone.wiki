@@ -33,7 +33,7 @@ _by Edimoon_
    * Ardupilot 사이트 : http://ardupilot.org/copter/docs/common-erle-brain-linux-autopilot.html  
    * 특징
      - 확인 중  
-![Erle-Brain3](https://static.wixstatic.com/media/6f0857_339ee5200ff84a269e61e43832cf4bd7~mv2.png/v1/fill/w_407,h_407,q_85,usm_0.66_1.00_0.01/6f0857_339ee5200ff84a269e61e43832cf4bd7~mv2.png)
+![Erle-Brain3](http://ardupilot.org/copter/_images/erlebrain2_1.jpg)
 
 ##
 ## 비공개 하드웨어   
