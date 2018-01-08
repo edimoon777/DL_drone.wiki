@@ -58,7 +58,7 @@ _by Edimoon_
 
 ![Crazyflie 2.0](https://www.bitcraze.io/images/Crazyflie2.0/Crazyflie2.0-585px.JPG)
 
-## 3DR Solo ($320) 
+## 3DR Solo (단품 $320, 김벌포함 $490) 
   * 공식 사이트 : https://3dr.com/solo-drone/
   * 제품 사양 : https://3dr.com/blog/solo-specs-just-the-facts-14480cb55722/
   * 개발자 사이트 : https://dev.3dr.com/index.html
