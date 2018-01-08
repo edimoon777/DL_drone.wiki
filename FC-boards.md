@@ -21,6 +21,10 @@ _by Edimoon_
 ### Beagle Bone Blue
    * 공식 사이트 : https://beagleboard.org/blue
    * Ardupilot 사이트 : http://ardupilot.org/copter/docs/common-beagle-bone-blue.html  
+   * 특징
+     - 리눅스 사용
+     - CPU : ARM Cortex-A8, 1GHz
+     - RAM : DDR3 512MB
 ![BeagleBone Blue](https://www.electronicproducts.com/uploadedImages/Board_Level_Products/Single_Board_Computer/BeagleBoard_Blue_Arrow.PNG)
 
 ### Erle-Brain
