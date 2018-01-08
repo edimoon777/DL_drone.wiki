@@ -32,7 +32,8 @@ _by Edimoon_
    * 공식 사이트 : https://erlerobotics.com/blog/
    * Ardupilot 사이트 : http://ardupilot.org/copter/docs/common-erle-brain-linux-autopilot.html  
    * 특징
-     - 확인 중  
+     - CPU : Quad-core Cortex A7
+     - RAM : 1GB   
 ![Erle-Brain3](http://ardupilot.org/copter/_images/erlebrain2_1.jpg)
 
 ##
