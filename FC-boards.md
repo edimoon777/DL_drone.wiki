@@ -8,20 +8,17 @@ _by Edimoon_
    * 공식 사이트 : https://pixhawk.org/
    * PX4 지원 사이트 :  https://docs.px4.io/en/flight_controller/pixhawk_series.html  
 
-|Pixhawk | Pixhawk 2|
-|--------|----------|
-|img     |    img   |
-|--------|----------|
-Pixhawk  
-![Pixhawk](https://images-na.ssl-images-amazon.com/images/I/412SSHeT5gL._SY300_.jpg)     
-Pixhawk 2  
-![Pixhawk2](http://store.jdrones.com/v/vspfiles/photos/pixhawkv2-2.jpg)  
-Pixhawk과 Pixhawk2 비교
+|  Pixhawk | Pixhawk 2.1|
+|:--------:|:----------:|
+|![Pixhawk](https://images-na.ssl-images-amazon.com/images/I/412SSHeT5gL._SY300_.jpg)|![Pixhawk2](http://store.jdrones.com/v/vspfiles/photos/pixhawkv2-2.jpg)|
+
+* Pixhawk과 Pixhawk2.1 비교  
 ![Pixhawk vs Pixhawk 2](http://cfile25.uf.tistory.com/image/251B323658201A5129B4E1)
 
 ### Beagle Bone Blue
    * 공식 사이트 : https://beagleboard.org/blue
-   * Ardupilot 사이트 : http://ardupilot.org/copter/docs/common-beagle-bone-blue.html
+   * Ardupilot 사이트 : http://ardupilot.org/copter/docs/common-beagle-bone-blue.html  
+![BeagleBone Blue](https://www.electronicproducts.com/uploadedImages/Board_Level_Products/Single_Board_Computer/BeagleBoard_Blue_Arrow.PNG)
 
 ### Erle-Brain
    * 공식 사이트 : https://erlerobotics.com/blog/
