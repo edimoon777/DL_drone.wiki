@@ -34,8 +34,12 @@ _by Edimoon_
     - '플레이' 선택
 
 5. Tutorial 따라하기
-    - Airsim 강화학습 : https://github.com/Microsoft/AirSim/blob/master/docs/reinforcement_learning.md
+    - AirSim 강화학습 : https://github.com/Microsoft/AirSim/blob/master/docs/reinforcement_learning.md
     - TensorFlow를 이용한 충돌회피 : https://github.com/simondlevy/AirSimTensorFlow
+
+6. 기타 자료
+    - AirSim 공개 뉴스 : https://www.suasnews.com/2017/02/microsoft-launches-airsim-drone-simulator/
+    - AirSim 상세 기술 논문 [(링크)](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/02/aerial-informatics-robotics.pdf)
 
 ***
 
