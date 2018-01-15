@@ -45,10 +45,12 @@ _by Edimoon_
     - AirSim을 이용한 프로젝트 : [SP02] Developing autonomous vehicles with AirSim [(링크)](https://www.slideshare.net/decode2017/sp02-developing-autonomous-vehicles-with-airsim)
 
 8. Windows에서 설치하기 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/build_windows.md)
- * Epic game launcher 설치
- * 4.16 엔진 설치 (약 4GB 다운로드 필요, 4.18 버전은 약 6G 필요)
- * Visual Studio Community 2015 with Update 3 설치 [(링크)](https://my.visualstudio.com/Downloads?PId=2226)
+    * Epic game launcher 설치
+    * 4.16 엔진 설치 (약 4GB 다운로드 필요, 4.18 버전은 약 6G 필요)
+    * Visual Studio Community 2015 with Update 3 설치 [(링크)](https://my.visualstudio.com/Downloads?PId=2226)
 
+9. Windows에서 라이브러리 추가하기
+    * 학습 탭에서 '랜드스케이프 산악(Landscape Mountains)' 프로젝트 생성.
 
 ***
 
