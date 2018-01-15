@@ -47,7 +47,7 @@ _by Edimoon_
 8. Windows에서 설치하기 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/build_windows.md)
  * Epic game launcher 설치
  * 4.16 엔진 설치
- * Visual Studio 2015 community 설치 [(링크)](https://my.visualstudio.com/Downloads?PId=2226)
+ * Visual Studio Community 2015 with Update 3 설치 [(링크)](https://my.visualstudio.com/Downloads?PId=2226)
 
 
 ***
