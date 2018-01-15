@@ -44,6 +44,9 @@ _by Edimoon_
     - AirSim 상세 기술 논문 [(링크)](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/02/aerial-informatics-robotics.pdf)
     - AirSim을 이용한 프로젝트 : [SP02] Developing autonomous vehicles with AirSim [(링크)](https://www.slideshare.net/decode2017/sp02-developing-autonomous-vehicles-with-airsim)
 
+8. Windows에서 설치하기
+
+
 ***
 
 ## Gazebo
