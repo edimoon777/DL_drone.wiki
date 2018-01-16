@@ -50,7 +50,8 @@ _by Edimoon_
     * Visual Studio Community 2015 with Update 3 설치 [(링크)](https://my.visualstudio.com/Downloads?PId=2226)
 
 9. Windows에서 라이브러리 추가하기
-    * 학습 탭에서 '랜드스케이프 산악(Landscape Mountains)' 프로젝트 생성.
+    * Unreal 언어 설정을 English로 수정(컴파일 에러 방지용)
+    * 학습 탭에서 'Landscape Mountains' 프로젝트 생성.
 
 ***
 
