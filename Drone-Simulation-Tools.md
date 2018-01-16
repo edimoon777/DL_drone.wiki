@@ -51,7 +51,7 @@ https://github.com/Microsoft/AirSim/blob/master/docs/unreal_custenv.md
     * Visual Studio Community 2015 with Update 3 설치 [(링크)](https://my.visualstudio.com/Downloads?PId=2226)
 
 9. Windows에서 라이브러리 추가하기
-    * Unreal 언어 설정을 English로 수정(컴파일 에러 방지용)
+    * Unreal 언어 설정을 English로 수정해야 함. 한글인 경우 경로가 한글로 생성되어 컴파일 과정에서 에러 발생함.
     * 학습 탭에서 'Landscape Mountains' 프로젝트 생성.
 
 ***
