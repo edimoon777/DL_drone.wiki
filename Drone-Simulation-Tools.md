@@ -34,6 +34,7 @@ _by Edimoon_
     - '플레이' 선택
 
 5. 시너리 추가 방법
+https://github.com/Microsoft/AirSim/blob/master/docs/unreal_custenv.md
 
 6. Tutorial 따라하기
     - AirSim 강화학습 : https://github.com/Microsoft/AirSim/blob/master/docs/reinforcement_learning.md
