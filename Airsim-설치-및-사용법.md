@@ -54,4 +54,45 @@ Unreal Engine과 AirSim을 빌드해서 사용하기 위해서는 Visual Studio 
 ### 5. 라이브러리 추가 [(원문 링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_custenv.md)
    * 주의) 프로젝트 생성 전에 Unreal 언어 설정을 English로 수정해야 합니다.  
      한글로 설정되어 있는 경우, 프로젝트 이름이 한글로 생성되어 컴파일 과정에서 에러 발생합니다.  
-   * 학습 탭에서 'Landscape Mountains' 를 찾은 후 프로젝트 생성.
+   * 학습 탭에서 'Landscape Mountains' 를 찾은 후 프로젝트를 생성한다. (2GB 다운로드 필요)
+   * Unreal의 `File menu`에서 `New C++ class`를 클릭하고 기본 옵션으로 두고, 이름도 `MyClass`로 하고 `Create Class`를 눌러 프로젝트를 생성한다.
+   * AirSim 폴더 내의 `Unreal\Plugins` 폴더를 `LandscapeMountains` 폴더로 복사한다.
+     이렇게 하면 Unreal project가 AirSim plugin을 사용할 수 있게 된다.
+   * `LandscapeMountains.uproject`를 아래와 같이 수정한다.  
+<pre><code>
+{
+	"FileVersion": 3,
+	"EngineAssociation": "4.16",
+	"Category": "Samples",
+	"Description": "",
+	"Modules": [
+		{
+			"Name": "LandscapeMountains",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"AirSim"
+			]
+		}
+	],
+	"TargetPlatforms": [
+		"MacNoEditor",
+		"WindowsNoEditor"
+	],
+	"Plugins": [
+		{
+			"Name": "AirSim",
+			"Enabled": true
+		}
+	]
+}
+</code></pre>
+
+   * 비주얼 스튜디오와 Unreal Editor를 종료한 후, 프로젝트 폴더의 `LandscapeMountains.uproject` 파일에서 마우스 오른쪽 클릭하고 `Generate Visual Studio Project Files`를 실행한다.
+     이 단계는 모든 플러그인과 소스파일을 체크하고 `.sln` 파일을 생성한다.  
+> Tip: If the Generate Visual Studio Project Files option is missing you may need to reboot your machine for the Unreal Shell extensions to take effect. If it is still missing then open the LandscapeMountains.uproject in the Unreal Editor and select Refresh Visual Studio Project from the File menu.  
+
+![Generate .sln file](https://github.com/Microsoft/AirSim/raw/master/docs/images/regen_sln.png)
+
+   * 비주얼 스튜디오에서 `LandscapeMountains.sln` 을 열고 "DebugGame Editor", "Win64" 빌드 환경으로 선택한다.  
+   * F5를 눌러 실행한다.  
