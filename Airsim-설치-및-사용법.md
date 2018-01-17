@@ -30,11 +30,28 @@ AirSim은 Unreal Engine에서 동작하기 때문에 Unreal Engine을 먼저 설
   
 
 # 윈도우 설치 방법  
-1. Windows에서 설치 따라하기 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/build_windows.md)  
-   * Epic game launcher 설치
-   * 4.16 엔진 설치 (약 4GB 다운로드 필요, 4.18 버전은 약 6G 필요)
-   * Visual Studio Community 2015 with Update 3 설치 [(링크)](https://my.visualstudio.com/Downloads?PId=2226)
+Unreal Engine과 AirSim을 빌드해서 사용하기 위해서는 Visual Studio 2015 Update3와 cmake 설치가 필요합니다.  
+*AirSim만 실행하기 위해서는 바이너리 파일을 다운받으셔도 됩니다. ([Neighborhood 예제 실행파일]())
 
-2. 라이브러리 추가 방법 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_custenv.md)
-   * Unreal 언어 설정을 English로 수정해야 함. 한글인 경우 경로가 한글로 생성되어 컴파일 과정에서 에러 발생함.
-   * 학습 탭에서 'Landscape Mountains' 프로젝트 생성.
+1. 빌드 환경 준비
+   * Visual Studio Community 2015 with Update 3 설치 [(다운로드 링크)](https://my.visualstudio.com/Downloads?PId=2226)  
+     약 4GB의 설치파일이 다운로드 됩니다.  
+   * cmake 설치 [(다운로드 링크)](https://cmake.org/download/)
+     : rpclib 서브모듈을 빌드하기 위해 필요하다고 한다.  
+
+2. Unreal 설치 [(원문 링크)](https://github.com/Microsoft/AirSim/blob/master/docs/build_windows.md)  
+   * Epic game launcher 설치 [(다운로드 링크)](https://www.unrealengine.com/download)
+   * Unreal Engine 4.16 설치 (약 4GB 다운로드 필요, 4.18 버전은 약 6G 필요)
+
+3. AirSim git Clone하기
+   * VS2015 x64 Native Tools Command Prompt에서 아래 명령을 실행해서 AirSim 파일을 동기화한다.  
+     C:\ 에서 아래 명령어를 실행하면 C:\AirSim 폴더가 생성된다.  
+     `git clone https://github.com/Microsoft/AirSim.git`
+
+4. 빌드하기
+   * 명령창에서 `build.cmd`를 실행해 빌드한다.
+
+5. 라이브러리 추가 [(원문 링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_custenv.md)
+   * 주의) 프로젝트 생성 전에 Unreal 언어 설정을 English로 수정해야 합니다.  
+     한글로 설정되어 있는 경우, 프로젝트 이름이 한글로 생성되어 컴파일 과정에서 에러 발생합니다.  
+   * 학습 탭에서 'Landscape Mountains' 를 찾은 후 프로젝트 생성.
