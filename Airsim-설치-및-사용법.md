@@ -31,7 +31,7 @@ AirSim은 Unreal Engine에서 동작하기 때문에 Unreal Engine을 먼저 설
 
 # 윈도우 설치 방법  
 Unreal Engine과 AirSim을 빌드해서 사용하기 위해서는 Visual Studio 2015 Update3와 cmake 설치가 필요합니다.
-*AirSim만 실행하기 위해서는 바이너리 실행파일만 다운받으면 됩니다. ([Neighborhood 실행파일]())
+*AirSim만 실행하기 위해서는 바이너리 실행파일만 다운받으면 됩니다. ([AirSim 실행파일](https://github.com/Microsoft/AirSim/releases))
 
 1. 빌드 환경 준비
    * Visual Studio Community 2015 with Update 3 설치 [(다운로드 링크)](https://my.visualstudio.com/Downloads?PId=2226)  
