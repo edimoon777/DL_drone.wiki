@@ -1,6 +1,6 @@
 # 리눅스 설치 방법 (Ubuntu 16.04 LTS 기준)
 
-1. Unreal Engine 설치 [(링크)](https://docs.unrealengine.com/latest/INT/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow/index.html)  
+### 1. Unreal Engine 설치 [(링크)](https://docs.unrealengine.com/latest/INT/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow/index.html)  
 AirSim은 Unreal Engine에서 동작하기 때문에 Unreal Engine을 먼저 설치합니다.  
 <pre><code>     # go to folder where you clone GitHub projects
      git clone -b 4.17 https://github.com/EpicGames/UnrealEngine.git
@@ -12,7 +12,7 @@ AirSim은 Unreal Engine에서 동작하기 때문에 Unreal Engine을 먼저 설
      make    ## 1시간 이상 소요됨.
 </code></pre>
 
-2. AirSim 설치 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)  
+### 2. AirSim 설치 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)  
 <pre><code>     # go to folder where you clone GitHub projects
      git clone https://github.com/Microsoft/AirSim.git
      cd AirSim
@@ -20,10 +20,10 @@ AirSim은 Unreal Engine에서 동작하기 때문에 Unreal Engine을 먼저 설
      ./build.sh
 </code></pre>
 
-3. Unreal 실행방법 [(링크)](https://docs.unrealengine.com/latest/INT/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow/4/index.html)  
+### 3. Unreal 실행 [(링크)](https://docs.unrealengine.com/latest/INT/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow/4/index.html)  
 `~/UnrealEngine/Engine/Binaries/Linux/$ ./UE4Editor`
 
-4. AirSim 실행방법 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_blocks.md)  
+### 4. AirSim 실행 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_blocks.md)  
     - Unreal에서 Blocks 프로젝트를 선택  
       `AirSim/Unreal/Environments/Blocks/Blocks.uproject`
     - '플레이' 선택
@@ -33,25 +33,25 @@ AirSim은 Unreal Engine에서 동작하기 때문에 Unreal Engine을 먼저 설
 Unreal Engine과 AirSim을 빌드해서 사용하기 위해서는 Visual Studio 2015 Update3와 cmake 설치가 필요합니다.
 *AirSim만 실행하기 위해서는 바이너리 실행파일만 다운받으면 됩니다. ([AirSim 실행파일](https://github.com/Microsoft/AirSim/releases))
 
-1. 빌드 환경 준비
+### 1. 빌드 환경 준비
    * Visual Studio Community 2015 with Update 3 설치 [(다운로드 링크)](https://my.visualstudio.com/Downloads?PId=2226)  
      약 4GB의 설치파일이 다운로드 됩니다.  
    * cmake 설치 [(다운로드 링크)](https://cmake.org/download/)
      : rpclib 서브모듈을 빌드하기 위해 필요하다고 한다.  
 
-2. Unreal 설치 [(원문 링크)](https://github.com/Microsoft/AirSim/blob/master/docs/build_windows.md)  
+### 2. Unreal 설치 [(원문 링크)](https://github.com/Microsoft/AirSim/blob/master/docs/build_windows.md)  
    * Epic game launcher 설치 [(다운로드 링크)](https://www.unrealengine.com/download)
    * Unreal Engine 4.16 설치 (약 4GB 다운로드 필요, 4.18 버전은 약 6G 필요)
 
-3. AirSim git Clone하기
+### 3. AirSim git Clone하기
    * VS2015 x64 Native Tools Command Prompt에서 아래 명령을 실행해서 AirSim 파일을 동기화한다.  
      C:\ 에서 아래 명령어를 실행하면 C:\AirSim 폴더가 생성된다.  
      `git clone https://github.com/Microsoft/AirSim.git`
 
-4. 빌드하기
+### 4. 빌드하기
    * 명령창에서 `build.cmd`를 실행해 빌드한다.
 
-5. 라이브러리 추가 [(원문 링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_custenv.md)
+### 5. 라이브러리 추가 [(원문 링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_custenv.md)
    * 주의) 프로젝트 생성 전에 Unreal 언어 설정을 English로 수정해야 합니다.  
      한글로 설정되어 있는 경우, 프로젝트 이름이 한글로 생성되어 컴파일 과정에서 에러 발생합니다.  
    * 학습 탭에서 'Landscape Mountains' 를 찾은 후 프로젝트 생성.
