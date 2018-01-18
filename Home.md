@@ -1,4 +1,4 @@
-딥러닝 드론 제작을 위한 정보를 정리하는 곳입니다.
+딥러닝 드론 제작 정보를 정리하는 곳입니다.
 
 [1. 드론 플랫폼 비교](https://github.com/edimoon777/DL_drone/wiki/Drone-Platforms)
 
