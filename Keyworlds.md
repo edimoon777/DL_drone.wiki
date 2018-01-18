@@ -26,6 +26,7 @@
 * Keras
 * CNTK (Cognitive Toolkit) : 마이크로소프트웨어 딥러닝 라이브러리
 * AlexNet
+* ResNet
 
 ## 고속 병렬 처리
 * CUDA
