@@ -1,20 +1,25 @@
 키워드들
 
 # 드론 관련
-PX4
-Pixhawk
-ROS
-MAVLink
-Ubuntu
+* PX4  
+* Pixhawk  
+* Ardupilot
+* Gazebo  
+* ROS
+* MAVLink
 
-CMake
-Visual Studio
-AirSim
+# 소프트웨어 개발환경
+* AirSim
+* CMake
+* Visual Studio
+* Ubuntu
 
-
-Python
-Pycharm
-Anaconda
+# 파이썬/딥러닝
+* Python
+* Pycharm
+* Anaconda Notepad Jupiter
+* AWS
+* Tensorflow
 
 gitHub
 gitHub page
