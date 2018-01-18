@@ -25,8 +25,8 @@ AirSim은 Unreal Engine에서 동작하기 때문에 Unreal Engine을 먼저 설
 
 ### 4. AirSim 실행 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_blocks.md)  
     - Unreal에서 Blocks 프로젝트를 선택  
-      `AirSim/Unreal/Environments/Blocks/Blocks.uproject`
-    - '플레이' 선택
+      `AirSim/Unreal/Environments/Blocks/Blocks.uproject`  
+    - '플레이' 선택  
   
 
 # 윈도우 설치 방법  
