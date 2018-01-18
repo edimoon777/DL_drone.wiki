@@ -9,6 +9,8 @@
 * MAVLink
 * QGroundControl
 * Cartographer
+* DJI SDK
+* Parrot SDK
 
 # 소프트웨어 개발환경
 * AirSim
