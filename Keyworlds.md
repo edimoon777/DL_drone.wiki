@@ -27,11 +27,11 @@
 
 ## 소프트웨어 개발환경
 * AirSim
-* Unreal
-* Unity
-* Visual Studio
-* CMake
-* Ubuntu
+* Unreal : AirSim, 배그, 언리얼토너먼트 등을 구동하는 3D 엔진
+* Unity : Unreal과 유사한 3D 엔진, Ubuntu GUI가 Unity로 만들어졌음.
+* Visual Studio : 윈도우 기본 IDE
+* CMake : AirSim 사용시 필요한 컴파일러
+* Ubuntu : 리눅스 계열 중 가장 편리하고 대중적인 OS 
 
 ## 공통 개발환경
 * gitHub
