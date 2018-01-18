@@ -1,5 +1,5 @@
 # AirSim 설치 및 사용 방법
-제가 테스트한 환경은 아래와 같습니다.  
+제가 테스트한 컴퓨터 환경은 아래와 같습니다.  
 > Lenovo X1 Carbon : i7-5600U 2.6GHz, RAM 8GB, Graphic intel HD5500 (내장형 그래픽)
 
 # 리눅스 설치 방법 (Ubuntu 16.04 LTS 기준)
