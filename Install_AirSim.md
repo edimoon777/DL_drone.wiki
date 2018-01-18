@@ -35,6 +35,7 @@ Unreal에서 Blocks 프로젝트를 선택합니다.
   
 
 # 윈도우 설치 방법  
+**※ AirSim도 MS꺼라 윈도우가 호환성이 좋고 대부분 예제도 윈도우 중심으로 이뤄져 있습니다.**  
 Unreal Engine과 AirSim을 빌드해서 사용하기 위해서는 Visual Studio 2015 Update3와 cmake 설치가 필요합니다.  
 *빌드하지 않고 AirSim만 실행하는 경우는 바이너리 실행파일만 다운받으면 됩니다. ([AirSim 실행파일](https://github.com/Microsoft/AirSim/releases))
 
