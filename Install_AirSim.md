@@ -57,6 +57,13 @@ Unreal Engine과 AirSim을 빌드해서 사용하기 위해서는 Visual Studio 
 
 ### 4. 빌드하기
    * ~AirSim 폴더 경로에서 명령창에 `build.cmd`를 실행해 빌드한다.
+> mavlink_sha256.h 에러 처리 방법  
+  메시지 : 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.  
+  해결법 : 해당하는 파일을 VS2015에서 열어서 다시 저장한다.  
+  
+> Half.h 에러 처리 방법  
+  메시지 : 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.   
+  해결법 : Half.h 파일을 열어서 "AS IS" 의 "를 삭제한다. (유니코드 문제 원인) [(링크)](https://github.com/Microsoft/AirSim/issues/76)  
 
 ### 5. 라이브러리 추가 [(원문 링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_custenv.md)
    * 주의) 프로젝트 생성 전에 Unreal 언어 설정을 English로 수정해야 합니다.  
