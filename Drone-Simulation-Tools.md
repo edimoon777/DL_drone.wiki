@@ -46,7 +46,10 @@ make posix jmavsim
 pxh> <code> commander takeoff </code>
 
 ## Rviz
-   * 공식 사이트 : http://wiki.ros.org/rviz
+시뮬레이션 S/W라기 보다는 센서 데이터를 표시해주는 도구  
+   * 공식 사이트 : http://wiki.ros.org/rviz  
+![Rviz](https://i.ytimg.com/vi/quqF5_ZE_fI/maxresdefault.jpg)
 
 ## X-Plane (유료)
-   * 공식 사이트 : http://www.x-plane.com/
+   * 공식 사이트 : http://www.x-plane.com/  
+![X-Plane](https://images-na.ssl-images-amazon.com/images/I/51pRHVe0ltL.jpg)
