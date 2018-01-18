@@ -48,7 +48,7 @@ Unreal Engine과 AirSim을 빌드해서 사용하기 위해서는 Visual Studio 
 ### 2. Unreal 설치 [(원문 링크)](https://github.com/Microsoft/AirSim/blob/master/docs/build_windows.md)  
    * Epic game launcher 설치 [(다운로드 링크)](https://www.unrealengine.com/download)
    * Unreal Engine 4.16 설치 (약 4GB 다운로드 필요, 4.18 버전은 약 6GB 필요)  
-     : 공식적으로 4.16버전을 지원한다고 하고, 다른 버전은 테스트가 필요하다고 합니다.
+     ※ 공식적으로 4.16버전을 지원하고, 다른 버전은 테스트가 필요합니다.
 
 ### 3. AirSim git Clone하기
    * VS2015 x64 Native Tools Command Prompt에서 아래 명령을 실행해서 AirSim 파일을 동기화한다.  
