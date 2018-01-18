@@ -49,7 +49,7 @@ Unreal Engine과 AirSim을 빌드해서 사용하기 위해서는 Visual Studio 
      `git clone https://github.com/Microsoft/AirSim.git`
 
 ### 4. 빌드하기
-   * 명령창에서 `build.cmd`를 실행해 빌드한다.
+   * ~AirSim 폴더 경로에서 명령창에 `build.cmd`를 실행해 빌드한다.
 
 ### 5. 라이브러리 추가 [(원문 링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_custenv.md)
    * 주의) 프로젝트 생성 전에 Unreal 언어 설정을 English로 수정해야 합니다.  
