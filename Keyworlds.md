@@ -18,7 +18,7 @@
 ## 파이썬/딥러닝
 * Python
 * Pycharm : 파이썬 개발환경
-* Anaconda Notepad Jupiter : 파이썬 개발환경
+* Anaconda Notebook Jupiter : 파이썬 개발환경
 * AWS : 아마존의 클라우딩 서비스
 * Tensorflow : 구글 딥러닝 라이브러리
 * Keras
