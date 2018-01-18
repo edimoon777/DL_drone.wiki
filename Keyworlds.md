@@ -25,6 +25,11 @@
 * Tensorflow : 구글 딥러닝 라이브러리
 * Keras
 * CNTK (Cognitive Toolkit) : 마이크로소프트웨어 딥러닝 라이브러리
+* AlexNet
+
+## 고속 병렬 처리
+* CUDA
+* Jetson TX1/2
 
 ## 소프트웨어 개발환경
 * AirSim
