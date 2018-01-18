@@ -7,13 +7,13 @@
 * PX4  
 * Pixhawk  
 * Ardupilot
-* Gazebo  
-* ROS
-* MAVLink
-* QGroundControl
-* Cartographer
-* DJI SDK
-* Parrot SDK
+* Gazebo  : 리눅스의 로봇 시뮬레이션 S/W, 센서 등의 물리 엔진이 좋고 편하다고 알려져있음.
+* MAVLink : 드론 통신 표준 프로토콜
+* ROS : 로봇 통신 미들웨어
+* QGroundControl : 유명한 GCS 소프트웨어
+* Cartographer : 구글에서 만든 SLAM 알고리즘, 최근 SLAM 분야를 평정했다고 함.
+* DJI SDK : DJI 드론과 연동할 수 있는 개발자 패키지, iOS와 안드로이드만 지원 (온보드 SDK는 매트릭스만 지원)
+* Parrot SDK : ARDrone, Bebop드론과 연동할 수 있는 개발자 패키지 (MAVLINK로 연동, 온보드S/W Inner loop은 수정 못함) 
 
 
 ## 파이썬/딥러닝
@@ -28,7 +28,7 @@
 
 ## 소프트웨어 개발환경
 * AirSim
-* Unreal : AirSim, 배그, 언리얼토너먼트 등을 구동하는 3D 엔진
+* Unreal : AirSim, 배그, 언리얼토너먼트 등을 구동하는 3D 엔진으로 현존하는 영상엔진 중 가장 현실적이라는 평이 있음.
 * Unity : Unreal과 유사한 3D 엔진, Ubuntu GUI가 Unity로 만들어졌음.
 * Visual Studio : 윈도우 기본 IDE
 * CMake : AirSim 사용시 필요한 컴파일러
