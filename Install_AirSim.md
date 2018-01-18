@@ -29,7 +29,8 @@ AirSim은 Unreal Engine에서 동작하기 때문에 Unreal Engine을 먼저 설
 `~/UnrealEngine/Engine/Binaries/Linux/$ ./UE4Editor`
 
 ### 4. AirSim 실행 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_blocks.md)  
-Unreal에서 Blocks 프로젝트를 선택합니다. (프로젝트 파일은 `AirSim/Unreal/Environments/Blocks/Blocks.uproject` 입니다.)  
+Unreal에서 Blocks 프로젝트를 선택합니다.  
+(프로젝트 파일은 `AirSim/Unreal/Environments/Blocks/Blocks.uproject` 입니다.)  
 '플레이' 선택하면 실행됩니다.   
   
 
