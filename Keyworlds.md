@@ -21,10 +21,9 @@
 * AWS
 * Tensorflow
 
+# 프로그래밍 지원 도구
 gitHub
 gitHub page
 SVN
 
-PX4
-Pixhawk
 
