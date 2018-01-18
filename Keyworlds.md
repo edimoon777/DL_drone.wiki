@@ -7,6 +7,8 @@
 * Gazebo  
 * ROS
 * MAVLink
+* QGroundControl
+* Cartographer
 
 # 소프트웨어 개발환경
 * AirSim
