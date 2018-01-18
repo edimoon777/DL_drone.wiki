@@ -10,7 +10,8 @@
 * Gazebo  : 리눅스의 로봇 시뮬레이션 S/W, 센서 등의 물리 엔진이 좋고 편하다고 알려져있음.
 * MAVLink : 드론 통신 표준 프로토콜
 * ROS : 로봇 통신 미들웨어
-* QGroundControl : 유명한 GCS 소프트웨어
+* QGroundControl : 가장 유명한 오픈소스 GCS S/W
+* APM Mission Planner : 오픈소스 GCS S/W
 * Cartographer : 구글에서 만든 SLAM 알고리즘, 최근 SLAM 분야를 평정했다고 함.
 * DJI SDK : DJI 드론과 연동할 수 있는 개발자 패키지, iOS와 안드로이드만 지원 (온보드 SDK는 매트리스만 지원)
 * Parrot SDK : ARDrone, Bebop드론과 연동할 수 있는 개발자 패키지 (MAVLINK로 연동, 온보드S/W Inner loop은 수정 못함) 
