@@ -25,7 +25,8 @@
 * Tensorflow : 구글 딥러닝 라이브러리
 * Keras
 * CNTK (Cognitive Toolkit) : 마이크로소프트웨어 딥러닝 라이브러리
-* AlexNet
+* Caffe : 버클리 대학에서 만든 딥러닝 프레임워크
+* AlexNet : CNN 구조로 ImageNet 대회에서 에러율 15.3%를 달성.
 * ResNet
 
 ## 고속 병렬 처리
