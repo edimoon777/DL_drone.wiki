@@ -20,10 +20,11 @@
 * Anaconda Notepad Jupiter
 * AWS
 * Tensorflow
+* K
 
 # 프로그래밍 지원 도구
-gitHub
-gitHub page
-SVN
+* gitHub
+* gitHub page
+* SVN
 
 
