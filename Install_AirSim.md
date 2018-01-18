@@ -65,6 +65,8 @@ Unreal Engine과 AirSim을 빌드해서 사용하기 위해서는 Visual Studio 
   메시지 : 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.   
   해결법 : Half.h 파일을 열어서 "AS IS" 의 "를 삭제한다. (유니코드 문제 원인) [(링크)](https://github.com/Microsoft/AirSim/issues/76)  
 
+빌드가 완료되면 `Unreal\Plugins` 폴더를 Unreal 프로젝트로 옮길 준비가 된것이다.
+
 ### 5. 라이브러리 추가 [(원문 링크)](https://github.com/Microsoft/AirSim/blob/master/docs/unreal_custenv.md)
    * 주의) 프로젝트 생성 전에 Unreal 언어 설정을 English로 수정해야 합니다.  
      한글로 설정되어 있는 경우, 프로젝트 이름이 한글로 생성되어 컴파일 과정에서 에러 발생합니다.  
