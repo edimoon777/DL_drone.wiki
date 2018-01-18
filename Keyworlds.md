@@ -34,7 +34,7 @@
 * Jetson TX1/2
 
 ## 소프트웨어 개발환경
-* AirSim
+* AirSim : 마이크로소프트웨에서 '17년에 공개한 오픈소스 시뮬레이션 S/W
 * Unreal : AirSim, 배그, 언리얼토너먼트 등을 구동하는 3D 엔진으로 현존하는 영상엔진 중 가장 현실적이라는 평이 있음.
 * Unity : Unreal과 유사한 3D 엔진, Ubuntu GUI가 Unity로 만들어졌음.
 * Visual Studio : 윈도우 기본 IDE
