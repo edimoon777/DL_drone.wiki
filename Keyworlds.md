@@ -20,14 +20,14 @@
 * Python : 인터프리터식, 객체지향적, 동적 타이핑 대화형 고급 프로그래밍 언어
 * Pycharm : 파이썬 개발환경
 * Anaconda : Math, 그래픽 함수등이 포함된 파이썬 개발환경 ()
-* Notebook Jupiter : 파이썬 개발환경 (웹서버-클라이언트 개념) 아나콘다 설치시 사용.
+* Jupyter notebook : 파이썬 개발환경 (웹서버-클라이언트 개념) 아나콘다 설치시 사용.
 * AWS : 아마존의 클라우딩 서비스
 * Tensorflow : 구글 딥러닝 라이브러리
 * Keras
 * CNTK (Cognitive Toolkit) : 마이크로소프트웨어 딥러닝 라이브러리
 * Caffe : 버클리 대학에서 만든 딥러닝 프레임워크
 * AlexNet : CNN 구조로 ImageNet 대회에서 에러율 15.3%를 달성.
-* ResNet
+* ResNet : 
 
 ## 고속 병렬 처리
 * CUDA
@@ -42,7 +42,7 @@
 * Ubuntu : 리눅스 계열 중 가장 편리하고 대중적인 OS 
 
 ## 공통 개발환경
-* gitHub
-* gitHub page
-* SVN
+* gitHub : 소스코드 및 wiki 공동작업
+* gitHub page : gitHub 자료로 웹페이지 제작
+* Slack : 개발자 메신저
 
