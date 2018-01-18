@@ -17,6 +17,7 @@ AirSim은 Unreal Engine에서 동작하기 때문에 Unreal Engine을 먼저 설
 </code></pre>
 
 ### 2. AirSim 설치 [(링크)](https://github.com/Microsoft/AirSim/blob/master/docs/build_linux.md)  
+이제 AirSim을 다운로드(git)하고 빌드를 합니다.
 <pre><code>     # go to folder where you clone GitHub projects
      git clone https://github.com/Microsoft/AirSim.git
      cd AirSim
