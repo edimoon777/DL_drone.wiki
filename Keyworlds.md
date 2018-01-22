@@ -47,5 +47,7 @@
 ## 공통 개발환경
 * gitHub : 소스코드 및 wiki 공동작업
 * gitHub page : gitHub 자료로 웹페이지 제작
+* SVN : 공동 개발
 * Slack : 개발자 메신저
+* Hangout
 
