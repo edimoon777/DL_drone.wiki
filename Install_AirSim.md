@@ -56,7 +56,8 @@ Unreal Engine과 AirSim을 빌드해서 사용하기 위해서는 Visual Studio 
      `git clone https://github.com/Microsoft/AirSim.git`
 
 ### 4. 빌드하기
-   * ~AirSim 폴더 경로에서 명령창에 `build.cmd`를 실행해 빌드한다.
+   * VS2015 x64 Native Tools Command Prompt를 실행한 후,  
+     ~AirSim 폴더 경로에서 명령창에 `build.cmd`를 실행해 빌드한다.
 > mavlink_sha256.h 에러 처리 방법  
   메시지 : 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.  
   해결법 : 해당하는 파일을 Visual Studio에서 열어서 다시 저장한다. (UTF-8으로 저장)  
