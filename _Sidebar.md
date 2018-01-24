@@ -14,4 +14,4 @@
 * [GCS 소프트웨어](https://github.com/edimoon777/DL_drone/wiki/GCS-Softwares)  
 
 # 기타
-* [키워드] https://github.com/edimoon777/DL_drone/wiki/Keyworlds
+* [키워드](https://github.com/edimoon777/DL_drone/wiki/Keyworlds)
