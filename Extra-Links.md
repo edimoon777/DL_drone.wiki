@@ -9,3 +9,4 @@
 2. GPU 클라우딩 서비스 조사
 3. Unreal 엔진 강의
 4. 리눅스 강의
+5. 딥러닝 라이브러리 특징 비교(Tensorflow, CNTK, Caffe)
