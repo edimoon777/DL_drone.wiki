@@ -35,7 +35,7 @@ _by Edimoon_
 * ResNet : Short cut 개념을 도입하여 ImageNet에서 에러율 3.57% 달성 
 
 ## 고속 병렬 처리
-* CUDA : nVidia사의 GPU 병렬처리 프로그램 언어
+* CUDA : nVidia GPU병렬 처리 프로그램 언어
 * Jetson TX1/2 : 최근 nVidia에서 출시한 임베디드 GPU보드 (TX1은 맥스웰 256 CUDA 코어, TX2는 파스칼 256 CUDA 코어)
 
 ## 소프트웨어 개발환경
