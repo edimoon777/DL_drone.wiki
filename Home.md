@@ -13,5 +13,3 @@
 [5. GCS 소프트웨어](https://github.com/edimoon777/DL_drone/wiki/GCS-Softwares)
 
 [6. SLAM 정보](https://github.com/edimoon777/DL_drone/wiki/slam)
-
-[7. PX4 명령어](https://github.com/edimoon777/DL_drone/wiki/PX4-Command)
