@@ -1,4 +1,5 @@
 # 딥러닝  
+* [딥러닝 퀴즈](https://github.com/edimoon777/DL_drone/wiki/Deep-Learning-Quiz)
 
 # 드론 제작 
 * [드론 플랫폼 비교](https://github.com/edimoon777/DL_drone/wiki/Drone-Platforms)  
