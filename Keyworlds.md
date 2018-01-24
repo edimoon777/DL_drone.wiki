@@ -36,7 +36,8 @@ _by Edimoon_
 
 ## 고속 병렬 처리
 * CUDA : nVidia사의 GPU 병렬처리 프로그램 언어
-* Jetson TX1/2 : 최근 nVidia에서 출시한 임베디드 GPU보드 (TX1은 맥스웰 256코어, TX2는 파스칼 256코어)
+* Jetson TX1/2 : 최근 nVidia에서 출시한 임베디드 GPU보드  
+                 (TX1은 맥스웰 256코어, TX2는 파스칼 256코어)
 
 ## 소프트웨어 개발환경
 * AirSim : 마이크로소프트웨에서 '17년에 공개한 오픈소스 시뮬레이션 S/W
