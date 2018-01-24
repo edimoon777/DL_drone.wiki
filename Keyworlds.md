@@ -35,8 +35,8 @@ _by Edimoon_
 * ResNet : Short cut 개념을 도입하여 ImageNet에서 에러율 3.57% 달성 
 
 ## 고속 병렬 처리
-* CUDA
-* Jetson TX1/2
+* CUDA : nVidia사의 GPU 병렬처리 프로그램 언어
+* Jetson TX1/2 : 최근 nVidia에서 출시한 임베디드 GPU보드
 
 ## 소프트웨어 개발환경
 * AirSim : 마이크로소프트웨에서 '17년에 공개한 오픈소스 시뮬레이션 S/W
