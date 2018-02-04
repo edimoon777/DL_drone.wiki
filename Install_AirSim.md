@@ -44,8 +44,9 @@ Unreal Engine과 AirSim을 빌드해서 사용하기 위해서는 Visual Studio 
 ### 1. 빌드 환경 준비
    * Visual Studio Community 2015 with Update 3 설치 [(다운로드 링크)](https://my.visualstudio.com/Downloads?PId=2226)  
      약 4GB의 설치파일이 다운로드 됩니다.  
-   * cmake 설치 [(다운로드 링크)](https://cmake.org/download/)
+   * cmake 설치 [(다운로드 링크)](https://cmake.org/download/)  
      : rpclib 서브모듈을 빌드하기 위해 필요하다고 한다.  
+     ※ 반드시 'Add CMake to the system PATH for all users"로 선택한다. 그렇지 않으면 PATH를 별도로 추가해줘야 한다.
 
 ### 2. Unreal 설치 [(원문 링크)](https://github.com/Microsoft/AirSim/blob/master/docs/build_windows.md)  
    * Epic game launcher 설치 [(다운로드 링크)](https://www.unrealengine.com/download)
