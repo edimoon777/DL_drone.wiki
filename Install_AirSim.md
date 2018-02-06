@@ -58,7 +58,7 @@ Unreal Engine과 AirSim을 빌드해서 사용하기 위해서는 Visual Studio 
    * VS2015 x64 Native Tools Command Prompt에서 아래 명령을 실행해서 AirSim 파일을 동기화한다.  
      C:\ 에서 아래 명령어를 실행하면 C:\AirSim 폴더가 생성된다. (약 400MB)  
      `git clone https://github.com/Microsoft/AirSim.git`
-   * git이 설치되지 않은 경우 git scm을 설치한다. [git사이트](https://git-scm.com/)
+   * git이 설치되지 않은 경우 git scm을 설치한다. [(git사이트)](https://git-scm.com/)  
 
 ### 4. 빌드하기
    * VS2015 x64 Native Tools Command Prompt를 실행한 후,  
