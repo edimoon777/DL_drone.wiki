@@ -34,6 +34,14 @@ It's convenient if the ROS environment variables are automatically added to your
 
 
 # Gazebo 설치 
+## 방법1. 자동설치  
+* PX4 개발자 사이트 : https://dev.px4.io/en/setup/dev_env_linux.html#jmavsimgazebo-simulation  
+To install the Gazebo and jMAVSim simulators:  
+Download [ubuntu_sim.sh](https://raw.githubusercontent.com/PX4/Devguide/master/build_scripts/ubuntu_sim.sh).  
+Run the script in a bash shell:  
+`source ubuntu_sim.sh`
+
+## 방법2. 수동설치
 * Gazebo 사이트 : http://gazebosim.org/  
 * 모두의 연구소 : http://www.modulabs.co.kr/board_GDCH80/1567  
 
@@ -55,7 +63,7 @@ For developers that work on top of Gazebo, one extra package
 
 # MAVROS 설치  
 ### 방법1. 자동 설치  
-* PX4 사이트 : https://dev.px4.io/en/setup/dev_env_linux.html#jmavsimgazebo-simulation  
+* PX4 개발자 사이트 : https://dev.px4.io/en/setup/dev_env_linux.html#jmavsimgazebo-simulation  
 Download [ubuntu_sim_ros_gazebo.sh](https://raw.githubusercontent.com/PX4/Devguide/master/build_scripts/ubuntu_sim_ros_gazebo.sh).  
 Run the script in a bash shell:  
 `source ubuntu_sim_ros_gazebo.sh`
