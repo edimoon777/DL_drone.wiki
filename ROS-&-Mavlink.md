@@ -77,3 +77,5 @@ Run the script in a bash shell:
 2. MAVROS 설치  
 `sudo apt-get install ros-kinetic-mavros ros-kinetic-mavros-extras`
 
+# Gazebo 실행해보기  
+PX4 사이트 : https://dev.px4.io/kr/simulation/gazebo.html  
