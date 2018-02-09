@@ -16,6 +16,9 @@ Setup your computer to accept software from packages.ros.org.
 Desktop-Full 버전을 설치합니다. 다른 버전은 홈페이지 참고하세요.
 `sudo apt-get install ros-kinetic-desktop-full`
 
+기타. 사용가능한 패키지 찾는 방법  
+`apt-cache search ros-kinetic`
+
 # Gazebo 설치
 
 # MAVROS 설치  
