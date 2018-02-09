@@ -29,7 +29,7 @@ It's convenient if the ROS environment variables are automatically added to your
 `echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc`  
 `source ~/.bashrc`
 
-6. Dependencies for building packages
+6. Dependencies for building packages  
 `sudo apt-get install python-rosinstall python-rosinstall-generator python-wstool build-essential`  
 
 
