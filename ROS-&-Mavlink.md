@@ -19,7 +19,7 @@ Desktop-Full 버전을 설치합니다. 다른 버전은 홈페이지 참고하�
   * 기타. 사용가능한 패키지 찾는 방법  
   `apt-cache search ros-kinetic`
 
-4. Initialize rosdep
+4. Initialize rosdep  
 Before you can use ROS, you will need to initialize rosdep. rosdep enables you to easily install system dependencies for source you want to compile and is required to run some core components in ROS.  
 `sudo rosdep init`  
 `rosdep update`  
