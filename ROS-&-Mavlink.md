@@ -33,7 +33,12 @@ It's convenient if the ROS environment variables are automatically added to your
 `sudo apt-get install python-rosinstall python-rosinstall-generator python-wstool build-essential`  
 
 
-# Gazebo 설치
+# Gazebo 설치  
+가장 간단한 Gazebo 설치 방법  
+`sudo apt-get install gazebo7`  
+
+* Gazebo 사이트 : http://gazebosim.org/  
+* 모두의 연구소 : http://www.modulabs.co.kr/board_GDCH80/1567  
 
 # MAVROS 설치  
 `sudo apt-get install ros-kinetic-mavros ros-kinetic-mavros-extras`
