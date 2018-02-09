@@ -1,6 +1,20 @@
-> Ubuntu 16.04LTS, Gazebo 7.0 기준입니다.
+> Ubuntu 16.04LTS, ROS Kinetic, Gazebo 7.0 기준입니다.
 
 # ROS 설치  
+[ROS Kinetic 설치법](http://wiki.ros.org/kinetic/Installation/Ubuntu)   
+[모두의 연구소 링크](http://www.modulabs.co.kr/index.php?mid=board_GDCH80&page=2&document_srl=1562)  
+
+1. Setup your sources.list 
+Setup your computer to accept software from packages.ros.org.  
+`sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list`
+
+2. Setup your keys  
+`sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116`
+
+3. Installation  
+`sudo apt-get update`  
+Desktop-Full 버전을 설치합니다. 다른 버전은 홈페이지 참고하세요.
+`sudo apt-get install ros-kinetic-desktop-full`
 
 # Gazebo 설치
 
