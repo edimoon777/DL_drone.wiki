@@ -13,7 +13,7 @@ Setup your computer to accept software from packages.ros.org.
 
 3. Installation  
 `sudo apt-get update`  
-Desktop-Full 버전을 설치합니다. 다른 버전은 홈페이지 참고하세요.
+Desktop-Full 버전을 설치합니다. 다른 버전은 홈페이지 참고하세요.  
 `sudo apt-get install ros-kinetic-desktop-full`
 
 기타. 사용가능한 패키지 찾는 방법  
