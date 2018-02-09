@@ -16,8 +16,22 @@ Setup your computer to accept software from packages.ros.org.
 Desktop-Full 버전을 설치합니다. 다른 버전은 홈페이지 참고하세요.  
 `sudo apt-get install ros-kinetic-desktop-full`
 
-기타. 사용가능한 패키지 찾는 방법  
-`apt-cache search ros-kinetic`
+  * 기타. 사용가능한 패키지 찾는 방법  
+  `apt-cache search ros-kinetic`
+
+4. Initialize rosdep
+Before you can use ROS, you will need to initialize rosdep. rosdep enables you to easily install system dependencies for source you want to compile and is required to run some core components in ROS.  
+`sudo rosdep init`  
+`rosdep update`  
+
+5. Environment setup
+It's convenient if the ROS environment variables are automatically added to your bash session every time a new shell is launched:  
+`echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc`  
+`source ~/.bashrc`
+
+6. Dependencies for building packages
+`sudo apt-get install python-rosinstall python-rosinstall-generator python-wstool build-essential`  
+
 
 # Gazebo 설치
 
