@@ -54,4 +54,18 @@ For developers that work on top of Gazebo, one extra package
 `sudo apt-get install libgazebo7-dev`  
 
 # MAVROS 설치  
+### 방법1. 자동 설치  
+* PX4 사이트 : https://dev.px4.io/en/setup/dev_env_linux.html#jmavsimgazebo-simulation  
+Download [ubuntu_sim_ros_gazebo.sh](https://raw.githubusercontent.com/PX4/Devguide/master/build_scripts/ubuntu_sim_ros_gazebo.sh).  
+Run the script in a bash shell:  
+`source ubuntu_sim_ros_gazebo.sh`
+
+### 방법2. 수동 설치  
+* 모두의 연구소 : http://www.modulabs.co.kr/board_GDCH80/1886  
+
+1. gazebo_ros_pkgs설치  
+`sudo apt-get install ros-indigo-gazebo6-ros-pkgs`  
+
+2. MAVROS 설치  
 `sudo apt-get install ros-kinetic-mavros ros-kinetic-mavros-extras`
+
