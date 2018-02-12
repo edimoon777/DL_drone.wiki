@@ -63,7 +63,7 @@ For developers that work on top of Gazebo, one extra package
 
 # MAVROS 설치  
 ### 방법1. 자동 설치  
-* PX4 개발자 사이트 : https://dev.px4.io/en/setup/dev_env_linux.html#jmavsimgazebo-simulation  
+* PX4 개발자 사이트 : https://dev.px4.io/kr/setup/dev_env_linux.html
 Download [ubuntu_sim_ros_gazebo.sh](https://raw.githubusercontent.com/PX4/Devguide/master/build_scripts/ubuntu_sim_ros_gazebo.sh).  
 Run the script in a bash shell:  
 `source ubuntu_sim_ros_gazebo.sh`
