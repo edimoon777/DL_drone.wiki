@@ -17,4 +17,4 @@
 # 기타
 * [키워드](https://github.com/edimoon777/DL_drone/wiki/Keyworlds)
 * [파이썬](https://github.com/edimoon777/DL_drone/wiki/Python)
-
+* [모임 회칙](https://github.com/edimoon777/DL_drone/wiki/Regulations)
