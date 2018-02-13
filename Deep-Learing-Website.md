@@ -9,3 +9,12 @@
 * 딥러닝 드론 만들기 페이스북 그룹 (비공개)  
 : https://www.facebook.com/groups/DLDrone/
 
+* 구글 TensorFlow  
+: https://www.tensorflow.org/
+
+* 마이크로소프트 CNTK  
+  - 공식 사이트 : https://www.microsoft.com/en-us/cognitive-toolkit/  
+  - gitHub : https://github.com/Microsoft/CNTK  
+
+
+
