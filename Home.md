@@ -1,5 +1,6 @@
 딥러닝 드론 제작 정보를 정리하는 곳입니다.
 # 딥러닝  
+* [딥러닝 사이트](https://github.com/edimoon777/DL_drone/wiki/Deep-Learing-Website)
 * [딥러닝 퀴즈](https://github.com/edimoon777/DL_drone/wiki/Deep-Learning-Quiz)
 
 # 드론 제작 
