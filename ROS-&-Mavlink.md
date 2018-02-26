@@ -2,7 +2,7 @@
 _by Edimoon_
 > Ubuntu 16.04LTS, ROS Kinetic, Gazebo 7.0 기준입니다.
 
-# ROS 설치  
+## ROS 설치  
 * ROS Kinetic 설치법 : http://wiki.ros.org/kinetic/Installation/Ubuntu   
 * 모두의 연구소 링크 : http://www.modulabs.co.kr/index.php?mid=board_GDCH80&page=2&document_srl=1562  
 
@@ -35,15 +35,15 @@ It's convenient if the ROS environment variables are automatically added to your
 `sudo apt-get install python-rosinstall python-rosinstall-generator python-wstool build-essential`  
 
 
-# Gazebo 설치 
-## 방법1. 자동설치  
+## Gazebo 설치 
+### 방법1. 자동설치  
 * PX4 개발자 사이트 : https://dev.px4.io/en/setup/dev_env_linux.html#jmavsimgazebo-simulation  
 To install the Gazebo and jMAVSim simulators:  
 Download [ubuntu_sim.sh](https://raw.githubusercontent.com/PX4/Devguide/master/build_scripts/ubuntu_sim.sh).  
 Run the script in a bash shell:  
 `source ubuntu_sim.sh`
 
-## 방법2. 수동설치
+### 방법2. 수동설치
 * Gazebo 사이트 : http://gazebosim.org/  
 * 모두의 연구소 : http://www.modulabs.co.kr/board_GDCH80/1567  
 
@@ -63,14 +63,14 @@ sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable `ls
 For developers that work on top of Gazebo, one extra package  
 `sudo apt-get install libgazebo7-dev`  
 
-# MAVROS 설치  
-### 방법1. 자동 설치  
+## MAVROS 설치  
+#### 방법1. 자동 설치  
 * PX4 개발자 사이트 : https://dev.px4.io/kr/setup/dev_env_linux.html  
 Download [ubuntu_sim_ros_gazebo.sh](https://raw.githubusercontent.com/PX4/Devguide/master/build_scripts/ubuntu_sim_ros_gazebo.sh).  
 Run the script in a bash shell:  
 `source ubuntu_sim_ros_gazebo.sh`
 
-### 방법2. 수동 설치  
+#### 방법2. 수동 설치  
 * 모두의 연구소 : http://www.modulabs.co.kr/board_GDCH80/1886  
 
 1. gazebo_ros_pkgs설치  
@@ -79,5 +79,5 @@ Run the script in a bash shell:
 2. MAVROS 설치  
 `sudo apt-get install ros-kinetic-mavros ros-kinetic-mavros-extras`
 
-# Gazebo 실행해보기  
+## Gazebo 실행해보기  
 PX4 사이트 : https://dev.px4.io/kr/simulation/gazebo.html  
