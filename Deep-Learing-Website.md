@@ -19,3 +19,6 @@
 * AI코리아팀  
 : http://aikorea.org/  
 
+* OpenAI Gym  
+: https://gym.openai.com  
+
