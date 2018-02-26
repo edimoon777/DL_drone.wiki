@@ -37,6 +37,8 @@ _by Edimoon_
 ## 고속 병렬 처리
 * CUDA : nVidia GPU병렬 처리를 위한 API
 * Jetson TX1/2 : 최근 nVidia에서 출시한 임베디드 GPU보드 (TX1은 맥스웰 256 CUDA 코어, TX2는 파스칼 256 CUDA 코어)
+* AWS : 아마존의 클라우드 컴퓨팅 서비스  
+* Azure(에저) : 마이크로소프트의 클라우드 컴퓨팅 서비스  
 
 ## 소프트웨어 개발환경
 * AirSim : 마이크로소프트웨에서 '17년에 공개한 오픈소스 시뮬레이션 S/W
