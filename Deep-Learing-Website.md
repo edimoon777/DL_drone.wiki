@@ -16,5 +16,6 @@
   - 공식 사이트 : https://www.microsoft.com/en-us/cognitive-toolkit/  
   - gitHub : https://github.com/Microsoft/CNTK  
 
-
+* AI코리아팀  
+: http://aikorea.org/  
 
