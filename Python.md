@@ -42,3 +42,6 @@ conda update conda #업데이트 확인
 
 ## Anaconda/Jupyter를 이용한 python 사용법
 http://temp123.tistory.com/category/ComputerScience/Python
+
+## OpenCV 설치 방법
+http://jwookkim.blogspot.kr/2017/06/python-annaconda-python-35-opencv3.html  
