@@ -6,3 +6,6 @@ _by Edimoon_
 `F1`: Keyboard shortcuts  
 `F` : FPV View  
 `/` : Chasing from back view  
+
+## AirSim Cookbook  
+MitchellSpryn사이트 : http://www.mitchellspryn.com/  
