@@ -1,4 +1,5 @@
 ## End-to-End Deep learning with AirSim
+이 페이지는 아래 사이트의 Tutorial을 위한 설명서이다.  
 https://github.com/Microsoft/AutonomousDrivingCookbook/tree/master/AirSimE2EDeepLearning
 
 # AirSim 설치  
@@ -36,8 +37,13 @@ Jupyter Notebook을 실행하고 git 소스코드 폴더를 선택한다.
 : Dataset으로부터 모델을 훈련시킴.  
 - COOKED_DATA_DIR 폴더와 MODEL_OUTPUT_DIR 폴더 확인하고 다른 경우 해당 폴더를 지정한다.  
 - 훈련시간은 1060 기준 약 5시간 소요.  
-- 
-
-
 
 # STEP3. Test Model
+: 훈련된 모델을 이용해 Airsim에서 자율 주행을 테스트함.  
+- model폴더에서 Loss 크기가 가장 작은 모델파일(.h5)을 골라 MODEL_PATH로 설정한다.  
+- 메모리 관련 오류가 발생할 경우는 MODEL_PATH 다음 줄에 아래와 같은 코드를 추가한다.
+`import tensorflow as tf`  
+`config = tf.ConfigProto()`    
+`config.gpu_options.allow_growth = True`    
+`sess = tf.Session(config=config)`  
+- 다음 스크립트를 순서대로 실행하면 AirSim이 동작하면서 자율 주행을 볼 수 있다.  
