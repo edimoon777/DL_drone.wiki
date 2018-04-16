@@ -18,6 +18,11 @@ client.getCollisionInfo(); 충돌 정보 가져오기
 client.simGetImage(0, cameraTypeMap[cameraType]); AirSim 영상 가져오기  
 client.simGetImages([ImageRequest(0, AirSimImageType.DepthPerspective, True, False)]) ; AirSim 영상 가져오기  
 client.simPrintLogMessage("Hello", "345", 2)  
+client.simGetPose(); 위치 가져오기  
+client.simSetPose(Pose(Vector3r(0, 0, 0), AirSimClientBase.toQuaternion(0, 0, 0)), True)  
+AirSimClientBase.wait_key('Press any key to set camera-0 gimble to 15-degree pitch')  
+client.setCameraOrientation(0, AirSimClientBase.toQuaternion(0.261799, 0, 0)); #radians  
+client.getCameraInfo(camera_id); 카메라 정보 가져오기  
 
 
 #### 차량 모델
@@ -35,6 +40,7 @@ client.moveToPosition(initX, initY, initZ, 5); 드론 위치 명령
 client.moveByVelocity(1, -0.67, -0.8, 5); 드론 속도 명령  
 client.getVelocity(); 드론 속도 가져오기  
 client.getPosition(); 드론 위치 가져오기  
+
 
 
 
