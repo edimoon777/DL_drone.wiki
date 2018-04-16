@@ -14,9 +14,11 @@ MitchellSpryn사이트 : http://www.mitchellspryn.com/
 client.confirmConnection();  
 client.enableApiControl(True)
 client.reset();  재실행
-client.getCollisionInfo(); 충돌 정보 가져오기 
+client.getCollisionInfo(); 충돌 정보 가져오기  
 client.simGetImage(0, cameraTypeMap[cameraType]); AirSim 영상 가져오기  
 client.simGetImages([ImageRequest(0, AirSimImageType.DepthPerspective, True, False)]) ; AirSim 영상 가져오기  
+client.simPrintLogMessage("Hello", "345", 2)  
+
 
 #### 차량 모델
 client = CarClient() ; 차량 모델 접속
