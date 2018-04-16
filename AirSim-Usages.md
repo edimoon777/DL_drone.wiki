@@ -40,6 +40,7 @@ client.land(); 착륙 명령
 client.hover(); 호버 명령  
 client.moveToPosition(initX, initY, initZ, 5); 드론 위치 명령  
 client.moveByVelocity(1, -0.67, -0.8, 5); 드론 속도 명령   
+client.moveByManual(vx_max = 1E6, vy_max = 1E6, z_min = -1E6, duration = 1E10); 수동 명령
 client.getVelocity(); 드론 속도 가져오기  
 client.getPosition(); 드론 위치 가져오기  
 client.getMultirotorState(); 드론 상태 정보 가져오기  
