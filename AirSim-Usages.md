@@ -18,7 +18,13 @@ client.enableApiControl(True)
 client.armDisarm(True)  
 client.takeoff(); 이륙 명령  
 client.land(); 착륙 명령  
-client.simGetImage(0, cameraTypeMap[cameraType]); AirSim 영상을 가져오기  
+client.simGetImage(0, cameraTypeMap[cameraType]); AirSim 영상 가져오기  
+client.simGetImages([ImageRequest(0, AirSimImageType.DepthPerspective, True, False)]) ; AirSim 영상 가져오기  
+client.setCarControls(car_controls);  차량 명령
+client.getCarState(); 차량 상태 가져오기
+client.reset();  재실행  
+
+
 
 
 #### Camera Type  
