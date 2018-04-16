@@ -14,6 +14,7 @@ MitchellSpryn사이트 : http://www.mitchellspryn.com/
 client.confirmConnection();  
 client.enableApiControl(True)
 client.reset();  재실행
+client.getCollisionInfo(); 충돌 정보 가져오기 
 client.simGetImage(0, cameraTypeMap[cameraType]); AirSim 영상 가져오기  
 client.simGetImages([ImageRequest(0, AirSimImageType.DepthPerspective, True, False)]) ; AirSim 영상 가져오기  
 
@@ -32,7 +33,7 @@ client.moveToPosition(initX, initY, initZ, 5); 드론 위치 명령
 client.moveByVelocity(1, -0.67, -0.8, 5); 드론 속도 명령  
 client.getVelocity(); 드론 속도 가져오기  
 client.getPosition(); 드론 위치 가져오기  
-client.getCollisionInfo(); 드론 충돌 정보 가져오기  
+
 
 
 #### Camera Type  
