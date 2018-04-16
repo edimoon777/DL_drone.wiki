@@ -28,7 +28,7 @@ client.getCameraInfo(camera_id); 카메라 정보 가져오기
 #### 차량 모델
 client = CarClient() ; 차량 모델 접속  
 client.getCarState(); 차량 상태 가져오기  
-client.setCarControls(car_controls);  차량 명령  
+client.setCarControls(car_controls);  차량 명령   car_controls.throttle = 0.5, car_controls.steering = 0  
 
 #### 드론 모델
 client = MultirotorClient() ; 드론 모델 접속  
