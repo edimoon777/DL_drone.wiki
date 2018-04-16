@@ -28,7 +28,9 @@ client.getCameraInfo(camera_id); 카메라 정보 가져오기
 #### 차량 모델
 client = CarClient() ; 차량 모델 접속  
 client.getCarState(); 차량 상태 가져오기  
-client.setCarControls(car_controls);  차량 명령   car_controls.throttle = 0.5, car_controls.steering = 0  
+client.setCarControls(car_controls);  차량 명령  
+ - car_controls.throttle = 0.5  
+ - car_controls.steering = 0  
 
 #### 드론 모델
 client = MultirotorClient() ; 드론 모델 접속  
@@ -44,9 +46,9 @@ client.getPosition(); 드론 위치 가져오기
 
 
 #### Camera Type  
- "depth": AirSimImageType.DepthVis  
- "segmentation": AirSimImageType.Segmentation  
- "seg": AirSimImageType.Segmentation  
- "scene": AirSimImageType.Scene  
- "disparity": AirSimImageType.DisparityNormalized  
- "normals": AirSimImageType.SurfaceNormals  
+0: "depth": AirSimImageType.DepthVis  
+1: "segmentation": AirSimImageType.Segmentation  
+2: "seg": AirSimImageType.Segmentation  
+3: "scene": AirSimImageType.Scene  
+4: "disparity": AirSimImageType.DisparityNormalized  
+5: "normals": AirSimImageType.SurfaceNormals  
