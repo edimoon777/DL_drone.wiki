@@ -34,6 +34,11 @@ client.setCarControls(car_controls);  차량 명령
 
 #### 드론 모델
 client = MultirotorClient() ; 드론 모델 접속  
+client.getVelocity(); 드론 속도 가져오기  
+client.getPosition(); 드론 위치 가져오기  
+client.getMultirotorState(); 드론 상태 정보 가져오기  
+client.getLandedState(); 드론 착륙 상태 가져오기
+client.getPitchRollYaw(); 드론 피치,롤,요 정보 가져오기  
 client.armDisarm(True); 드론 활성화/비활성화  
 client.takeoff(); 이륙 명령  
 client.land(); 착륙 명령   
@@ -41,10 +46,10 @@ client.hover(); 호버 명령
 client.moveToPosition(initX, initY, initZ, 5); 드론 위치 명령  
 client.moveByVelocity(1, -0.67, -0.8, 5); 드론 속도 명령   
 client.moveByManual(vx_max = 1E6, vy_max = 1E6, z_min = -1E6, duration = 1E10); 수동 명령
-client.getVelocity(); 드론 속도 가져오기  
-client.getPosition(); 드론 위치 가져오기  
-client.getMultirotorState(); 드론 상태 정보 가져오기  
-client.getLandedState(); 드론 착륙 상태 가져오기  
+client.moveOnPath([Vector3r(0,-253,z),Vector3r(125,-253,z),Vector3r(125,0,z),Vector3r(0,0,z),Vector3r(0,0,-20)],  
+                        12, 120, DrivetrainType.ForwardOnly, YawMode(False,0), 20, 1)  
+client.setRCData(rcdata = RCData(pitch = 0.0, throttle = 1.0, is_initialized = True, is_valid = True))
+
 
 #### Camera Type  
 0: "depth": AirSimImageType.DepthVis  
