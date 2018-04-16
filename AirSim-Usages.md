@@ -11,20 +11,22 @@ _by Edimoon_
 MitchellSpryn사이트 : http://www.mitchellspryn.com/  
 
 ## 명령어
-client = MultirotorClient() ; 드론 모델 접속  
-client = CarClient() ; 차량 모델 접속
 client.confirmConnection();  
-client.enableApiControl(True)   
-client.armDisarm(True)  
-client.takeoff(); 이륙 명령  
-client.land(); 착륙 명령  
+client.enableApiControl(True)
+client.reset();  재실행
 client.simGetImage(0, cameraTypeMap[cameraType]); AirSim 영상 가져오기  
 client.simGetImages([ImageRequest(0, AirSimImageType.DepthPerspective, True, False)]) ; AirSim 영상 가져오기  
 
-client.setCarControls(car_controls);  차량 명령  
+#### 차량 모델
+client = CarClient() ; 차량 모델 접속
 client.getCarState(); 차량 상태 가져오기  
-client.reset();  재실행  
+client.setCarControls(car_controls);  차량 명령 
+
+#### 드론 모델
+client = MultirotorClient() ; 드론 모델 접속  
 client.armDisarm(True); 드론 활성화/비활성화
+client.takeoff(); 이륙 명령  
+client.land(); 착륙 명령   
 client.moveToPosition(initX, initY, initZ, 5); 드론 위치 명령  
 client.moveByVelocity(1, -0.67, -0.8, 5); 드론 속도 명령  
 client.getVelocity(); 드론 속도 가져오기  
