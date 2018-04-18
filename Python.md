@@ -45,3 +45,16 @@ http://temp123.tistory.com/category/ComputerScience/Python
 
 ## OpenCV 설치 방법
 http://jwookkim.blogspot.kr/2017/06/python-annaconda-python-35-opencv3.html  
+
+## Conda 명령어
+conda update --help  
+conda update conda  
+conda list  
+conda list --revisions  
+conda install opencv  
+conda install -c menpo opencv=2.4.11  
+conda create --name snowflakes biopython  
+conda create --name bunnies python=3 astroid babel  
+conda info --envs  
+conda create --name flowers --clone snowflakes  
+conda search --full-name python  
