@@ -1,3 +1,7 @@
+## 개발 환경
+- Ubuntu 16.04 LTS
+- 그래픽카드 : nVidia GTX1060 6GB
+
 ## 참고 사이트
 https://yunsangq.github.io/articles/2017-02/Ubuntu-16.04(64bit),-CUDA-8.0,-cuDNN-5.1-Install
 
@@ -15,5 +19,9 @@ sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt-get update
 ```
 
+## CUDA 설치
+
+
+## CuDNN 설치
 
 
