@@ -19,6 +19,10 @@ sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt-get update
 ```
 
+완료되면 System Settings에 들어가서 Software & Updates -> Additional Drivers 탭으로 이동하자.  
+CUDA 8.0은 최소 367.4x 이상의 드라이버가 필요하다. 
+나는 384.130을 선택했다.  
+
 ## CUDA 설치
 
 
