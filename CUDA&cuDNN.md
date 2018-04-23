@@ -76,7 +76,7 @@ export LD_LIBRARY_PATH=/usr/local/cuda-8.0/lib64\${LD_LIBRARY_PATH:+:${LD_LIBRAR
 source ~/.bashrc
 nvcc --version
 ```
-이렇게 출력되면 된다.
+이렇게 출력되면 정상적으로 설치된 것이다.
 ```
 nvcc: NVIDIA (R) Cuda compiler driver
 Copyright (c) 2005-2016 NVIDIA Corporation
@@ -98,10 +98,14 @@ cd cuda
 sudo cp include/cudnn.h /usr/local/cuda/include
 sudo cp lib64/libcudnn* /usr/local/cuda/lib64
 sudo chmod a+r /usr/local/cuda/lib64/libcudnn*
-cat /usr/local/cuda/include/cudnn.h | grep CUDNN_MAJOR -A 2
 ```
 
-이때 출력 화면에 CUDNN_MAJOR가 포함되어 있으면 제대로 설치된 것이다.
+정상 설치여부를 확인하기 위해 아래와 같이 입력한다.  
+참고로 cat 은 파일을 열어보는 명령어이다.  
+```
+cat /usr/local/cuda/include/cudnn.h | grep CUDNN_MAJOR -A 2
+```
+이때 출력 화면에 아래와 같이 CUDNN_MAJOR가 포함되어 있으면 제대로 설치된 것이다.
 ```
 #define CUDNN_MAJOR 7
 #define CUDNN_MINOR 1
@@ -110,6 +114,8 @@ cat /usr/local/cuda/include/cudnn.h | grep CUDNN_MAJOR -A 2
 #define CUDNN_VERSION    (CUDNN_MAJOR * 1000 + CUDNN_MINOR * 100 + CUDNN_PATCHLEVEL)
 #include "driver_types.h"
 ```
+
+
 ## Tensorflow 삭제 및 -gpu 설치 명령  
 `pip uninstall tensorflow`  
 `pip install tensorflow-gpu`  
