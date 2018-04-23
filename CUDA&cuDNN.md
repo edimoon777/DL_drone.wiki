@@ -66,6 +66,22 @@ Samples: Installed in /home/사용자 이름
 ```
 이런 내용이 나오면 설치가 정상적으로 완료된 것이다.
 
+이제 PATH variable을 설정해야한다.
+```
+export PATH=/usr/local/cuda-8.0/bin${PATH:+:${PATH}}
+export LD_LIBRARY_PATH=/usr/local/cuda-8.0/lib64\${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
+source ~/.bashrc
+nvcc --version
+```
+이렇게 출력되면 된다.
+```
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2016 NVIDIA Corporation
+Built on Tue_Jan_10_13:22:03_CST_2017
+Cuda compilation tools, release 8.0, V8.0.61
+```
+
+
 ##
 ## CuDNN 설치
 
