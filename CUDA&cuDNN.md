@@ -84,10 +84,29 @@ Cuda compilation tools, release 8.0, V8.0.61
 
 ##
 ## CuDNN 설치
+cuDNN Download 에서 cuDNN v7.1과 CUDA 8.0에 해당하는 버튼을 누르고 cuDNN v7.1.3 Library for Linux를 클릭해 다운받는다.  
+https://developer.nvidia.com/rdp/cudnn-download  
 
+터미널에서 아래와 같이 압축을 풀고 파일을 복사한다.
+```
+cd <다운로드 경로>
+sudo tar -xzvf cudnn-8.0-linux-x64-v7.1.tgz
+cd cuda
+sudo cp include/cudnn.h /usr/local/cuda/include
+sudo cp lib64/libcudnn* /usr/local/cuda/lib64
+sudo chmod a+r /usr/local/cuda/lib64/libcudnn*
+cat /usr/local/cuda/include/cudnn.h | grep CUDNN_MAJOR -A 2
+```
 
-
-
+이때 출력 화면에 CUDNN_MAJOR가 포함되어 있으면 제대로 설치된 것이다.
+```
+#define CUDNN_MAJOR 7
+#define CUDNN_MINOR 1
+#define CUDNN_PATCHLEVEL 3
+--
+#define CUDNN_VERSION    (CUDNN_MAJOR * 1000 + CUDNN_MINOR * 100 + CUDNN_PATCHLEVEL)
+#include "driver_types.h"
+```
 ## Tensorflow 삭제 및 -gpu 설치 명령  
 `pip uninstall tensorflow`  
 `pip install tensorflow-gpu`  
