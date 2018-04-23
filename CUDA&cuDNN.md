@@ -5,6 +5,7 @@
 ## 참고 사이트
 https://yunsangq.github.io/articles/2017-02/Ubuntu-16.04(64bit),-CUDA-8.0,-cuDNN-5.1-Install
 
+##
 ## nVidia 드라이버 업데이트
 패키지 업데이트를 수행한다.
 ```
@@ -29,9 +30,43 @@ nvidia-settings
 ```
 를 입력하면 NVIDIA X Server Settings가 실행된다. 이러면 드라이버 설치가 완료된 것이다.  
 
+##
 ## CUDA 설치
+nVidia에서 CUDA 설치파일을 다운로드한다.  
+Linux >> x86_64 >> Ubuntu >> 16.04 >> runfile(local) 옵션 선택  
+https://developer.nvidia.com/cuda-80-ga2-download-archive  
 
+다운받은 폴더에서 설치 파일을 아래와 같이 실행한다.  
+```
+cd Downloads
+sudo sh cuda_8.0.61_375.26_linux.run
+```
 
+실행하면 End User License Agreement가 나오게 되는데 이때 Ctrl+c를 누르면 다음과 같은 질문이 나오고
+> accept/decline/quit: accept  
+> 이후엔 옵션을 설정하는 부분으로  
+> Install NVIDIA Accelerated Graphics Driver for Linu….?이 질문은 이미 위에서 설치했기 때문에   
+> (y)es/(n)o/(q)uit: n  
+> Install the CUDA 8.0 Toolkit? 당연히 대답은  
+> (y)es/(n)o/(q)uit: y  
+> Enter Toolkit Location [ default is /usr/local/cuda-8.0 ]:  
+> 엔터를 쳐서 default를 사용한다.  
+> Do you want to install a symbolic link at /usr/local/cuda?  
+> (y)es/(n)o/(q)uit: y  
+> Install the CUDA 8.0 Samples?  
+> (y)es/(n)o/(q)uit: y  
+> Enter CUDA Samples Location [ default is /home/사용자 이름 ]:  
+> 엔터를 쳐서 default를 사용한다.  
+
+설치가 진행되고 끝나면 Summary를 통해 결과를 확인할 수 있다. 우리가 확인해야할 Summary는
+```
+Driver: Not Selected
+Toolkit: Installed in /usr/local/cuda-8.0
+Samples: Installed in /home/사용자 이름
+```
+이런 내용이 나오면 설치가 정상적으로 완료된 것이다.
+
+##
 ## CuDNN 설치
 
 
