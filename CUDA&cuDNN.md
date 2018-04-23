@@ -1,6 +1,9 @@
 ## 개발 환경
 - Ubuntu 16.04 LTS
 - 그래픽카드 : nVidia GTX1060 6GB
+- 그래픽 드라이버 : v384.130
+- CUDA : v8.0
+- cuDNN : v7.1
 
 ## 참고 사이트
 https://yunsangq.github.io/articles/2017-02/Ubuntu-16.04(64bit),-CUDA-8.0,-cuDNN-5.1-Install
