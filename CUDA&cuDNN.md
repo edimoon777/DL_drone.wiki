@@ -83,14 +83,14 @@ Copyright (c) 2005-2016 NVIDIA Corporation
 Built on Tue_Jan_10_13:22:03_CST_2017
 Cuda compilation tools, release 8.0, V8.0.61
 ```
-> 재부팅하여 nvcc --version을 했을 때, 'nvcc'가 설치되어 있지 않다고 나오는 경우는 아래와 같이 수동으로 경로를 추가한다.
-> https://askubuntu.com/questions/885610/nvcc-version-command-says-nvcc-is-not-installed
-> nano /home/%user/.bashrc 로 파일을 연다.
-> 위 경로를 추가한다.
-> ctrl+o   --> save
-> enter    --> accept changes
-> ctrl+x   --> close editor
-> source .bashrc
+> 재부팅하여 nvcc --version을 했을 때, 'nvcc'가 설치되어 있지 않다고 나오는 경우는 아래와 같이 수동으로 경로를 추가한다.  
+> https://askubuntu.com/questions/885610/nvcc-version-command-says-nvcc-is-not-installed  
+> nano /home/%user/.bashrc 로 파일을 연다.  
+> 위 경로를 추가한다.  
+> ctrl+o   --> save  
+> enter    --> accept changes  
+> ctrl+x   --> close editor  
+> source .bashrc  
 
 ##
 ## CuDNN 설치
