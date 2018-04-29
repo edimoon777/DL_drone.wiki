@@ -92,6 +92,10 @@ Cuda compilation tools, release 8.0, V8.0.61
 > ctrl+x   --> close editor  
 > source .bashrc  
 
+### CUDA 설치 테스트 방법  
+NVIDIA_CUDA-8.0_Samples 폴더에서 `make` 를 실행하여 컴파일한다.  
+
+
 ##
 ## CuDNN 설치
 cuDNN Download 에서 cuDNN v7.1과 CUDA 8.0에 해당하는 버튼을 누르고 cuDNN v7.1.3 Library for Linux를 클릭해 다운받는다.  
