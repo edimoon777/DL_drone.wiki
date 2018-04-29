@@ -93,8 +93,14 @@ Cuda compilation tools, release 8.0, V8.0.61
 > source .bashrc  
 
 ### CUDA 설치 테스트 방법  
-NVIDIA_CUDA-8.0_Samples 폴더에서 `make` 를 실행하여 컴파일한다.  
+NVIDIA_CUDA-8.0_Samples 폴더에서 `make` 를 실행하여 컴파일한다. 
+'Finished building CUDA samples'가 나오면 성공이다.  
 
+이제 생성된 샘플을 실행해보자.  
+```
+$ cd 0_Simple/asyncAPI/
+./asyncAPI
+```
 
 ##
 ## CuDNN 설치
