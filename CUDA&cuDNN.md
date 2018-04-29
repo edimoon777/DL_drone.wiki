@@ -136,6 +136,7 @@ cat /usr/local/cuda/include/cudnn.h | grep CUDNN_MAJOR -A 2
 ## Tensorflow 삭제 및 -gpu 설치 명령  
 `pip uninstall tensorflow`  
 `pip install tensorflow-gpu`  
+> pip가 설치되어 있지 않은 경우는 `sudo apt-get install pip`로 pip를 설치한다.  
 
 ## 설치 확인 방법
 1. GPU & Tensorflow 확인 방법1 (추천기능 없음)  
