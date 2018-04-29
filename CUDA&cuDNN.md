@@ -90,6 +90,7 @@ Cuda compilation tools, release 8.0, V8.0.61
 > ctrl+o   --> save
 > enter    --> accept changes
 > ctrl+x   --> close editor
+> source .bashrc
 
 ##
 ## CuDNN 설치
