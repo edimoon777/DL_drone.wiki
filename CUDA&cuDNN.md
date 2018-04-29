@@ -99,7 +99,7 @@ NVIDIA_CUDA-8.0_Samples 폴더에서 `make` 를 실행하여 컴파일한다.
 이제 생성된 샘플을 실행해보자.  
 ```
 $ cd 0_Simple/asyncAPI/
-./asyncAPI
+$ ./asyncAPI
 ```
 
 ##
