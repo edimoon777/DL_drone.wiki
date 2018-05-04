@@ -1,3 +1,5 @@
+참고 사이트 : http://webnautes.tistory.com/1030  
+
 ```
 $ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D CMAKE_INSTALL_PREFIX=/usr/local \
