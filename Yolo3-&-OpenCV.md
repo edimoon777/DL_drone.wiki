@@ -1,6 +1,7 @@
 참고 사이트 : http://webnautes.tistory.com/1030  
 
 ```
+$ cd opencv/opencv-3.4.0/build  
 $ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D CMAKE_INSTALL_PREFIX=/usr/local \
 -D WITH_TBB=OFF \
