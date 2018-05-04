@@ -23,3 +23,4 @@ $ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D BUILD_NEW_PYTHON_SUPPORT=ON \
 ../
 ```
+sudo apt-get install python-opencv  
