@@ -101,6 +101,15 @@ NVIDIA_CUDA-8.0_Samples 폴더에서 `make` 를 실행하여 컴파일한다.
 $ cd 0_Simple/asyncAPI/
 $ ./asyncAPI
 ```
+아래와 비슷하게 나오면 CUDA 설치 성공이다.
+```
+[./asyncAPI] - Starting...  
+GPU Device 0: "GeForce GTX 1060 with Max-Q Design" with compute capability 6.1  
+CUDA device [GeForce GTX 1060 with Max-Q Design]  
+time spent executing by the GPU: 11.91  
+time spent by CPU in CUDA calls: 0.03  
+CPU executed 45351 iterations while waiting for GPU to finish  
+```
 
 ##
 ## CuDNN 설치
