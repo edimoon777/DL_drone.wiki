@@ -24,3 +24,8 @@ $ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 ../
 ```
 sudo apt-get install python-opencv  
+
+에러 발생시 처리방법 1
+```  
+sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev
+```
