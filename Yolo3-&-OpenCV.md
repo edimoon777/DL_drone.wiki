@@ -20,12 +20,14 @@ $ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D BUILD_PERF_TESTS=OFF \
 -D WITH_QT=ON \
 -D WITH_OPENGL=ON \
--D OPENCV_EXTRA_MODULES_PATH=../../../opencv_contrib/modules \
+-D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib-3.4.0/modules \
 -D WITH_V4L=ON  \
 -D WITH_FFMPEG=ON \
 -D WITH_XINE=ON \
 -D BUILD_NEW_PYTHON_SUPPORT=ON \
 ../
+
+
 ```
 sudo apt-get install python-opencv  
 
