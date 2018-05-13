@@ -1,4 +1,8 @@
 참고 사이트 : http://webnautes.tistory.com/1030  
+>libqt5-dev 설치 안되는 경우, 아래 사이트를 참고해서 qtdeclarative5-dev를 설치한다.  
+https://prognotes.net/2016/11/install-qt-5-development-tools-linux/  
+
+
 
 ```
 $ cd opencv/opencv-3.4.0/build  
