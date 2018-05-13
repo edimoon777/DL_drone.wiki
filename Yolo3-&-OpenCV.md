@@ -1,7 +1,8 @@
-참고 사이트 : http://webnautes.tistory.com/1030  
+# 중요 사이트
+- YOLO사이트 : https://pjreddie.com/darknet/yolo/  
+- OpenCV 설치 참고 사이트 : http://webnautes.tistory.com/1030  
 >libqt5-dev 설치 안되는 경우, 아래 사이트를 참고해서 qtdeclarative5-dev를 설치한다.  
 https://prognotes.net/2016/11/install-qt-5-development-tools-linux/  
-
 
 
 ```
@@ -26,9 +27,8 @@ $ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D WITH_XINE=ON \
 -D BUILD_NEW_PYTHON_SUPPORT=ON \
 ../
-
-
 ```
+
 sudo apt-get install python-opencv  
 
 에러 발생시 처리방법 1
